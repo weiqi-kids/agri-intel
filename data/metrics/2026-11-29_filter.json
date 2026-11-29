@@ -1,0 +1,16 @@
+{
+  "total_raw": 367,
+  "dup_title": 192,
+  "no_date": 0,
+  "too_old": 149,
+  "gate1_fail": 5,
+  "gate2_fail": 11,
+  "passed": 10,
+  "gate2_samples": [
+    "Sociedad Quimica y Minera (NYSE:SQM) Hits New 12-Month Low - Here's Why - MarketBeat",
+    "AlphaValue/Baader Europe Upgrades Yara International to Add - www.marketscreener.com",
+    "Yara International ASA (0O7D.L) Seasonal returns chart - Yahoo Finance Australia",
+    "OCI NV (OIC.DU) Seasonal returns chart - Yahoo Finance UK",
+    "OCI N.V. (0QGH.IL) Seasonal returns chart - Yahoo Finance Australia"
+  ]
+}
