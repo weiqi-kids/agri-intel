@@ -1,0 +1,16 @@
+{
+  "total_raw": 356,
+  "dup_title": 175,
+  "no_date": 0,
+  "too_old": 130,
+  "gate1_fail": 6,
+  "gate2_fail": 18,
+  "passed": 27,
+  "gate2_samples": [
+    "Nutrien targets $1B in additional free cash flow by 2029 (NTR:NYSE) - Seeking Alpha",
+    "Nutrien targets $1-billion free-cash-flow growth by 2029, higher shareholder returns - The Globe and",
+    "Nutrien targets free-cash-flow growth, shareholder returns after margin-squeezing year - Canadian Ca",
+    "Mosaic shuttering Florida mine in response to global sulfur disruptions - Brownfield Ag News",
+    "The Mosaic Company (0K3B.IL) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada"
+  ]
+}
