@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T05:09:36.188406Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-02-001",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "How to move grain out of your bins",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "planting_season",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.farmprogress.com/marketing/how-to-move-grain-out-of-your-bins"
+    },
+    {
+      "rank": 2,
+      "event_id": "adm-2026-12-02-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Archer Daniels Midland (NYSE:ADM) Stock: Insider Regina Jones Sells 1,429 Shares - MarketBeat",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaVpVSm1Qc1Jjd3RWM0kzSFVLMUhqZ3UtWk0wVzdxb0ZaYjVyb0tTd2FqVXYtaF9xclJCWmpiZjlaeVFxdEdaWC1ROGtOZnhacWFkeUFFaWdfYjZhUGdTUTR6c2VMV21JNld2cGlJcWVHWWlaaWlfaUx1andjaVdHTUlvOERNODd0WWpYaTBkVGlZbjVSUzBWQ0xzTDhEMjF2SFdrYmFHelFqNk5xMlV2bE52dFh5cy1NOENqc2x3QUJxa29rVS1kalR5VktjZXpwOFpuRw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "planting_season": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 1.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "adm",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 2
+      },
+      {
+        "id": "planting_season",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 350,
+    "dup_title": 164,
+    "too_old": 124,
+    "gate1_blocked": 3,
+    "gate2_blocked": 19,
+    "passed": 40,
+    "pass_rate": "21.5%",
+    "gate2_block_rate": "10.2%",
+    "gate2_samples": [
+      "Nutrien targets $1B in additional free cash flow by 2029 (NTR:NYSE) - Seeking Alpha",
+      "Nutrien targets free-cash-flow growth, shareholder returns after margin-squeezing year - The Western",
+      "Nutrien targets $1-billion free-cash-flow growth by 2029, higher shareholder returns - The Globe and",
+      "Mosaic shuttering Florida mine in response to global sulfur disruptions - Brownfield Ag News",
+      "Yara International ASA (IU2.F) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為ADM相關動態：「How to move grain out of your bins」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "How to move grain out of your bins（種植季節、農業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Archer Daniels Midland (NYSE:ADM) Stock: Insider Regina Jones Sells 1,429 Sha...（農業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

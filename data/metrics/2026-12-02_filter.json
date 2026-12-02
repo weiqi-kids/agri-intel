@@ -1,0 +1,16 @@
+{
+  "total_raw": 350,
+  "dup_title": 164,
+  "no_date": 0,
+  "too_old": 124,
+  "gate1_fail": 3,
+  "gate2_fail": 19,
+  "passed": 40,
+  "gate2_samples": [
+    "Nutrien targets $1B in additional free cash flow by 2029 (NTR:NYSE) - Seeking Alpha",
+    "Nutrien targets free-cash-flow growth, shareholder returns after margin-squeezing year - The Western",
+    "Nutrien targets $1-billion free-cash-flow growth by 2029, higher shareholder returns - The Globe and",
+    "Mosaic shuttering Florida mine in response to global sulfur disruptions - Brownfield Ag News",
+    "Yara International ASA (IU2.F) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
