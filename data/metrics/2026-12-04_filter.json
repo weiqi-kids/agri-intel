@@ -1,0 +1,16 @@
+{
+  "total_raw": 258,
+  "dup_title": 124,
+  "no_date": 0,
+  "too_old": 103,
+  "gate1_fail": 1,
+  "gate2_fail": 7,
+  "passed": 23,
+  "gate2_samples": [
+    "Nutrien aims to return more money to investors after margin-squeezing year - The Western Producer",
+    "Nutrien targets $1-billion free-cash-flow growth by 2029, higher shareholder returns - The Globe and",
+    "Sociedad Química y Minera de Chile S.A. (SQM) Options Chain - Yahoo! Finance Canada",
+    "FMC DEADLINE: SueWallSt Reminds FMC Corporation Investors of Upcoming Securities Class Action Deadli",
+    "FMC Shareholder Alert: FMC Corporation Securities Class - GlobeNewswire"
+  ]
+}

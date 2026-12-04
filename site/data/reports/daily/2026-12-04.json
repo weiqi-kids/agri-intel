@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T16:31:45.163500Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-04-010",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "16 ways to farm better in 2027",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/farm-business/16-ways-to-farm-better-in-2027"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-04-015",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Maryland's record-setting farmer braces for costly 2027",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.farmprogress.com/crops/maryland-s-record-setting-farmer-braces-for-costly-2027"
+    },
+    {
+      "rank": 3,
+      "event_id": "intrepid-2026-12-04-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Form 4 Intrepid Potash Inc: Kevin S. Crutchfield (Director, CEO) For: 2 December - Investing.com UK",
+      "companies": [
+        "intrepid"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMGRCd3hPd0stR25UcmtHbGpUTURfOF9oSUJ5Ynk3dV9XOU5uZFFyNzdYUXZkQXdXQzdUQnhMSXZBSjRlTGhhM1lSOHg0OEN1Mnd5ZWFaOFB2Yjk4c080YVFIN21FdUhCSmRSTkRMb2ZhZnJMWEZMa251ZXd1WkxhTnF0ZmhTUDZoLVUwcE8tQU5XUmhFT09oblhUNzNjY19ueFhTT0hpYWFFU2xBOFBveWRvdVJRWFl0T1ZUakxTOXNQcVVjWjJxbW4zWWFpVVUt?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "bunge-2026-12-04-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Form 4 Bunge Global SA: Kellie Sears (Chief Human Resources Officer) For: 1 December - Investing.com Canada",
+      "companies": [
+        "bunge"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRk1Da21CTURiNUNabjlOY0hoM3pKYndxMF8wU1gtY3lXRzA1bkJBd09uZk5fMEFIQlJoUWljaEpvVzcxTHFVV2VlUXBOWURGQVMyQWRRLU1aZ0tWRHFxZG1NbjVRY2pER1lxQ2s2YkFwUW9hRWh0RGVpZ192RTFIeDNsdVFJNGtxODg5VEwtckw3WTQ1NGdKZFhQb0NmUV8xbjVOSmQ3N1E5eUl2WF8xcDNhS3ViQjlyaTFHQ3JZZFZLUWtJamdyZVlTVDY3czVFTGp5d2hiSGc?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-04-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "USDA Exports: China buys more soybeans",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/marketing/flash-sales"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 15,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.07,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "planting_season": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 16,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 13,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "intrepid",
+        "count": 1
+      },
+      {
+        "id": "bunge",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 15
+      },
+      {
+        "id": "planting_season",
+        "count": 2
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 258,
+    "dup_title": 124,
+    "too_old": 103,
+    "gate1_blocked": 1,
+    "gate2_blocked": 7,
+    "passed": 23,
+    "pass_rate": "17.2%",
+    "gate2_block_rate": "5.2%",
+    "gate2_samples": [
+      "Nutrien aims to return more money to investors after margin-squeezing year - The Western Producer",
+      "Nutrien targets $1-billion free-cash-flow growth by 2029, higher shareholder returns - The Globe and",
+      "Sociedad Química y Minera de Chile S.A. (SQM) Options Chain - Yahoo! Finance Canada",
+      "FMC DEADLINE: SueWallSt Reminds FMC Corporation Investors of Upcoming Securities Class Action Deadli",
+      "FMC Shareholder Alert: FMC Corporation Securities Class - GlobeNewswire"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 16 則事件，焦點為Intrepid、Bunge相關動態：「16 ways to farm better in 2027」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "16 ways to farm better in 2027（法說會、農業產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Maryland's record-setting farmer braces for costly 2027（農業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

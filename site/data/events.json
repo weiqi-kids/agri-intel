@@ -18,6 +18,299 @@
     ]
   },
   {
+    "id": "intrepid-2026-12-04-001",
+    "date": "2026-12-04",
+    "companies": [
+      "intrepid"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Form 4 Intrepid Potash Inc: Kevin S. Crutchfield (Director, CEO) For: 2 December - Investing.com UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMGRCd3hPd0stR25UcmtHbGpUTURfOF9oSUJ5Ynk3dV9XOU5uZFFyNzdYUXZkQXdXQzdUQnhMSXZBSjRlTGhhM1lSOHg0OEN1Mnd5ZWFaOFB2Yjk4c080YVFIN21FdUhCSmRSTkRMb2",
+    "sources": [
+      {
+        "name": "intrepid",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMGRCd3hPd0stR25UcmtHbGpUTURfOF9oSUJ5Ynk3dV9XOU5uZFFyNzdYUXZkQXdXQzdUQnhMSXZBSjRlTGhhM1lSOHg0OEN1Mnd5ZWFaOFB2Yjk4c080YVFIN21FdUhCSmRSTkRMb2ZhZnJMWEZMa251ZXd1WkxhTnF0ZmhTUDZoLVUwcE8tQU5XUmhFT09oblhUNzNjY19ueFhTT0hpYWFFU2xBOFBveWRvdVJRWFl0T1ZUakxTOXNQcVVjWjJxbW4zWWFpVVUt?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "bunge-2026-12-04-002",
+    "date": "2026-12-04",
+    "companies": [
+      "bunge"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Form 4 Bunge Global SA: Kellie Sears (Chief Human Resources Officer) For: 1 December - Investing.com Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRk1Da21CTURiNUNabjlOY0hoM3pKYndxMF8wU1gtY3lXRzA1bkJBd09uZk5fMEFIQlJoUWljaEpvVzcxTHFVV2VlUXBOWURGQVMyQWRRLU1aZ0tWRHFxZG1NbjVRY2pER1lxQ2s2Yk",
+    "sources": [
+      {
+        "name": "bunge",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRk1Da21CTURiNUNabjlOY0hoM3pKYndxMF8wU1gtY3lXRzA1bkJBd09uZk5fMEFIQlJoUWljaEpvVzcxTHFVV2VlUXBOWURGQVMyQWRRLU1aZ0tWRHFxZG1NbjVRY2pER1lxQ2s2YkFwUW9hRWh0RGVpZ192RTFIeDNsdVFJNGtxODg5VEwtckw3WTQ1NGdKZFhQb0NmUV8xbjVOSmQ3N1E5eUl2WF8xcDNhS3ViQjlyaTFHQ3JZZFZLUWtJamdyZVlTVDY3czVFTGp5d2hiSGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-003",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "USDA Exports: China buys more soybeans",
+    "summary": "The 2026-27 marketing year for corn and soybeans began Sept. 1",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/marketing/flash-sales",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-004",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Ready, set, sell! Tips for moving out stored grain",
+    "summary": "Morning Market Analysis: Soybean futures slumped to their lowest levels in more than a week overnight amid weakness in energy markets and continued strength in the U.S. dollar.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-005",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Montana couple named 2026 organic grower of year",
+    "summary": "Farm Progress America: Doug and Anna Jones-Crabtree of Vilicus Farms earn top organic honor at Organic Growers Summit for regenerative dry land grain operation in Montana.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/tv-and-radio/montana-couple-named-2026-organic-grower-of-year",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-006",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Farmers could pay price for Missouri River water diversions",
+    "summary": "Ag Matters: As Western states look for new water sources, Missouri is fighting to protect downstream agriculture, navigation and communities.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/farm-policy/farmers-could-pay-price-for-missouri-river-water-diversions",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-007",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Montana couple wins Grower of the Year Award at Organic Grower Summit",
+    "summary": "Doug Crabtree and Anna Jones-Crabtree have built a thriving organic farm in northern Montana rooted in stewarding the land and bringing others into agriculture.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/names-in-the-news/montana-couple-wins-grower-of-the-year-award-at-organic-grower-summit",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-008",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "A New Year’s challenge: Sharpen your speaking skills",
+    "summary": "Hayhurst’s Hayloft: Now is the time to pick your New Year’s resolution. If improved speaking skills rises to the top, perhaps the Indiana Farm Bureau Discussion Meet competition is for you.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/farm-life/a-new-year-s-challenge-sharpen-your-speaking-skills",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-009",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tired of doomscrolling? Here's some good news from farm country",
+    "summary": "Cowtowns &amp; Skyscrapers: This month, let’s call out the blessings we have in our rural communities, starting with our environmental helpers.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/farm-life/tired-of-doomscrolling-here-s-some-good-news-from-farm-country",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-010",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "16 ways to farm better in 2027",
+    "summary": "From fertilizer timing to crop insurance, experts share how farmers can protect profits amid falling prices and rising input costs. Plus, what to watch from Congress.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/farm-business/16-ways-to-farm-better-in-2027",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-011",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "planting_season",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Tightening supplies could add hustle and bustle to grain markets",
+    "summary": "Ag Marketing IQ: A demand shift in next week’s USDA reports or a weather blip in Brazil, Argentina or India could spur a rally in corn, soybeans or wheat. Watch these five market motivators.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/marketing/tightening-supplies-could-add-hustle-and-bustle-to-grain-markets",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-012",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "planting_season",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Harvest photo album: Antique combines, pickers and their stories",
+    "summary": "Here is the third part of Nebraska Farmer’s slideshows featuring old-time combines, pickers, shellers and threshing machines.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/farming-equipment/harvest-photo-album-antique-combines-pickers-and-their-stories",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-013",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Iowa farmers morph muddy mess into reliable cattle water source",
+    "summary": "A new solar-powered livestock watering system implemented with USDA assistance allows the Dorale family in Crawford County, Iowa, to better use pasture, reduce soil erosion, and boost cow numbers and ",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/conservation-and-sustainability/iowa-farmers-morph-muddy-mess-into-reliable-cattle-water-source",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-014",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SharpShooter robot takes aim at weeds, labor costs",
+    "summary": "Verdant Robotics' turret-based sprayer promises faster return on investment as farm labor grows scarcer and pricier.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/weeds/sharpshooter-robot-takes-aim-at-weeds-labor-costs",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-015",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Maryland's record-setting farmer braces for costly 2027",
+    "summary": "Field Snapshot: Chris Weaver breaks down his growing season and how he’s surviving soaring fertilizer and fuel prices.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/crops/maryland-s-record-setting-farmer-braces-for-costly-2027",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-04-016",
+    "date": "2026-12-04",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What can farmers expect in 2027?",
+    "summary": "Truth on the Ground: American Farm Bureau Federation’s John Newton discussed the challenges farmers face going into the new year.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/farm-business/what-can-farmers-expect-in-2027-",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "cf_industries-2026-12-03-001",
     "date": "2026-12-03",
     "companies": [
@@ -145,6 +438,139 @@
       {
         "name": "farm_progress",
         "url": "https://www.farmprogress.com/farm-life/don-t-ignore-your-body-telling-you-something-is-wrong",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "fmc-2026-12-03-008",
+    "date": "2026-12-03",
+    "companies": [
+      "fmc"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "FMC UPCOMING DEADLINE: SueWallSt Alerts FMC Corporation Stockholders of Securities Class Action - Contact the Firm - PR Newswire",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQkRDX1lwcFNSc1pGM1dyeFN6WUJ4elUxeXc1NHBjZWtjVkoxUHBwbnRTWDg2enladk5ndWx0dGl5VXJ2QUNVQWgwTGFXNmRUUTI5aUwxMjFJRk5pSlV6LWxCYTAwX3hEUzBoRFBGSl",
+    "sources": [
+      {
+        "name": "fmc",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQkRDX1lwcFNSc1pGM1dyeFN6WUJ4elUxeXc1NHBjZWtjVkoxUHBwbnRTWDg2enladk5ndWx0dGl5VXJ2QUNVQWgwTGFXNmRUUTI5aUwxMjFJRk5pSlV6LWxCYTAwX3hEUzBoRFBGSlFDSkdENC0tSEFockV1NkFiWmxqZlBYQnI4SUptMVlpWG9pZmVxYms3R3Fac3JkRGk2dzVZSXZIYlVESDY5V0RSSmlDX09jUkJBUjd0NFdZUVFqVmdkeGFJeXVrbG1jX1RPc0hjdlo1dnlKWnFnbVpyZ0JVQUtpZVhVZ3VGbnlOanN4d3U2aFZRcTIxTkZ3UQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adm-2026-12-03-009",
+    "date": "2026-12-03",
+    "companies": [
+      "adm"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Archer-Daniels-Midland: Strong Biofuel Demand, Thinner Crush Margins (NYSE:ADM) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOVUZpUklycXBVbGJod0NnZl9RMDU2WmxyQWU5QS1GTXRwY3o3NTBkWXBYTG1rSUg2aUM2RERpcUw3aUhRUVhnaGhsUGRDM0hZT2xvVmZyUDN2cmNrMzFjUDJKNWFjTU8tMTFjS2FxY0",
+    "sources": [
+      {
+        "name": "adm",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVUZpUklycXBVbGJod0NnZl9RMDU2WmxyQWU5QS1GTXRwY3o3NTBkWXBYTG1rSUg2aUM2RERpcUw3aUhRUVhnaGhsUGRDM0hZT2xvVmZyUDN2cmNrMzFjUDJKNWFjTU8tMTFjS2FxY0xzc2lzNmtSN3pkSC1hX1JkQ28zMTVYZElqTERMVmJKTElxV3A5TVRnMXdxdTh4TzhGLUk2UmQ3R1dnTHVGMEtnVGo1bw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "kubota-2026-12-03-010",
+    "date": "2026-12-03",
+    "companies": [
+      "kubota"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kubota buys 11.9mn shares for ¥30bn, three-quarters of its buyback cap - Tokyo Brief",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPSHVMTlBUZC1CMGw4ejhsYk14a3hGUGYxWk1VRElWNVB6Y1ZPanByLVVFNG1lUHlsYngxUDNiTWxHX0JqQ2VsTml5SzY5REVOa2tvOHRGNm02TUpoU1ZIVm1FY0dUdkRVbzRuQUwyQz",
+    "sources": [
+      {
+        "name": "kubota",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSHVMTlBUZC1CMGw4ejhsYk14a3hGUGYxWk1VRElWNVB6Y1ZPanByLVVFNG1lUHlsYngxUDNiTWxHX0JqQ2VsTml5SzY5REVOa2tvOHRGNm02TUpoU1ZIVm1FY0dUdkRVbzRuQUwyQzA3SDZ0YUdtVkQ2YWFNcC1TVHJwNE8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-011",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "planting_season",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Top Tips: Can grain markets go into winter on a hot streak?",
+    "summary": "Postharvest rally hopes remain alive in corn and soybeans, but markets face a number of headwinds as 2026 winds down.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/management/top-tips-can-grain-markets-go-into-winter-on-a-hot-streak-",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-012",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Grains struggle to keep rally in motion",
+    "summary": "Afternoon Market Recap: Commodity prices were mixed following Thursday’s session.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-013",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "planting_season",
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Are you ready to sell your stored grain?",
+    "summary": "Many farmers likely have grain in storage from this fall’s harvest, but holding tight may not be the most profitable path. In this webinar recap, two experts offer actionable steps to consider.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/marketing/are-you-ready-to-sell-your-stored-grain-",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-03-014",
+    "date": "2026-12-03",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Strong El Niño may boost wheat, cut global food supply",
+    "summary": "Farm Progress America: Historic El Niño pattern could boost winter wheat yields in the Plains while worsening hunger and extreme weather risks in vulnerable regions worldwide.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/tv-and-radio/strong-el-ni-o-may-boost-wheat-cut-global-food-supply",
         "type": "rss"
       }
     ]
