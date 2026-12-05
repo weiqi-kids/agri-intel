@@ -1,0 +1,16 @@
+{
+  "total_raw": 315,
+  "dup_title": 178,
+  "no_date": 0,
+  "too_old": 96,
+  "gate1_fail": 3,
+  "gate2_fail": 20,
+  "passed": 18,
+  "gate2_samples": [
+    "Nutrien targets $1B in additional free cash flow by 2029 (NTR:NYSE) - Seeking Alpha",
+    "Nutrien targets $1 billion in additional free cash flow by 2029 - Indian Chemical News",
+    "Form 4 CF Industries Holding: Robert C. Arzbaecher (Director) For: 3 December - Investing.com UK",
+    "Yara International ASA (YARIY) Seasonal returns chart - Yahoo Finance UK",
+    "OCI N.V. (OIC.F) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
