@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:41:43.616205Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "kubota-2026-12-06-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Kubota ships 10,000th M7000 Series tractor - world-agritech.com",
+      "companies": [
+        "kubota"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NS092eHY0bkNmemdPakpaU0p0aWdCcGVQZkFVTkk0MXBuM0ZhcWtOQnVST2tXOWpOWnR6SVFaZ0o0RUNqLUV0RGlFLU8xaENNVFVjZ0lqM3BfTGZKVG5FNnhzbFF5Y2FUal90U3ZjeEgtYm9vNGlrVw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "kubota",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 371,
+    "dup_title": 208,
+    "too_old": 132,
+    "gate1_blocked": 3,
+    "gate2_blocked": 24,
+    "passed": 4,
+    "pass_rate": "2.5%",
+    "gate2_block_rate": "14.7%",
+    "gate2_samples": [
+      "What Nutrien Shareholders Got Right - Webull",
+      "Nutrien targets $1B in additional free cash flow by 2029 (NTR:NYSE) - Seeking Alpha",
+      "Form 4 The Mosaic Company: Walter F. Precourt III (EVP - Operations) For: 1 December - Investing.com",
+      "The Mosaic Company (MOSC34.SA) Seasonal returns chart - Yahoo Finance UK",
+      "Yara International ASA (YARIY) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為Kubota相關動態：「Kubota ships 10,000th M7000 Series tractor - world-agrite...」。主要關注主題為農業產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Kubota ships 10,000th M7000 Series tractor - world-agritech.com（農業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Kubota為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
