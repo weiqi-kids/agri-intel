@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-07",
+  "date_range": {
+    "start": "2026-12-01",
+    "end": "2026-12-07"
+  },
+  "generated_at": "2026-12-07T21:10:24.244745Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "unknown-2026-12-01-021",
+      "date": "2026-12-01",
+      "title": "New irrigation tech could boost water use efficiency",
+      "importance_score": 0.75
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "planting_season": {
+      "this_week": 3,
+      "last_week": 6,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.33
+    },
+    "industry_general": {
+      "this_week": 37,
+      "last_week": 96,
+      "week_over_week_change": "-61%",
+      "sentiment_this_week": 0.1
+    },
+    "earnings": {
+      "this_week": 3,
+      "last_week": 12,
+      "week_over_week_change": "-75%",
+      "sentiment_this_week": 0.0
+    },
+    "crop_price": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "adm": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "cf_industries": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 3
+    },
+    "cnhi": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "intrepid": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "bunge": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "corteva": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "kubota": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 122,
+        "last": 199,
+        "change_pct": -38.7
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-01",
+      "event_count": 45,
+      "sentiment_avg": -0.03
+    },
+    {
+      "date": "2026-12-02",
+      "event_count": 25,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "event_count": 16,
+      "sentiment_avg": 0.16
+    },
+    {
+      "date": "2026-12-04",
+      "event_count": 21,
+      "sentiment_avg": 0.05
+    },
+    {
+      "date": "2026-12-05",
+      "event_count": 3,
+      "sentiment_avg": 0.17
+    },
+    {
+      "date": "2026-12-06",
+      "event_count": 1,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-07",
+      "event_count": 11,
+      "sentiment_avg": -0.09
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-01 ~ 2026-12-07）共 122 則事件，重點為「New irrigation tech could boost water use effic...」。事件量較上週減少，市場進入觀望階段。",
+    "watchlist": [
+      {
+        "company": "ADM",
+        "reason": "農作物價格趨勢值得關注，可能影響供應鏈佈局。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

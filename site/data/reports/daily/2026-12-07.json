@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:10:24.159945Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-07-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "DNA tools are reshaping modern cattle breeding",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/cattle-news/dna-tools-are-reshaping-modern-cattle-breeding"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-07-009",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Why cattle market may have more room to run",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/livestock/why-cattle-market-may-have-more-room-to-run"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-07-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Candid about cotton: What 2026 taught, what 2027 demands",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/cotton/candid-about-cotton-what-2026-taught-what-2027-demands"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-07-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Will lawmakers put a farm bill under Christmas tree?",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "crop_price",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-07-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Aging barge fleet threatens grain export costs",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/tv-and-radio/aging-barge-fleet-threatens-grain-export-costs"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.1,
+      "sentiment_7d_avg": null
+    },
+    "crop_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 11,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 9,
+      "negative": 2
+    },
+    "top_companies": [],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 10
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "crop_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 20,
+    "dup_title": 10,
+    "too_old": 0,
+    "gate1_blocked": 0,
+    "gate2_blocked": 0,
+    "passed": 10,
+    "pass_rate": "100.0%",
+    "gate2_block_rate": "0.0%",
+    "gate2_samples": [],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 11 則事件，焦點為農業產業通用、法說會、農作物價格相關動態：「DNA tools are reshaping modern cattle breeding」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "DNA tools are reshaping modern cattle breeding（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "Why cattle market may have more room to run（法說會、農業產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "農作物價格話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
