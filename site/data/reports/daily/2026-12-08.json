@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:53:21.711679Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-08-018",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Tech company makes tracking milk simple",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.farmprogress.com/dairy-cattle/tech-company-makes-tracking-milk-simple"
+    },
+    {
+      "rank": 2,
+      "event_id": "nutrien-2026-12-08-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Beyond Nutrien: Small Cap Potash Stocks With Real Upside Potential - Simply Wall St",
+      "companies": [
+        "nutrien"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPV1ZNYXdZQzhWSm1WaGl4b21DZGhGRnFjaFpyUkJabXN6dTM5d05KRk10RUVHWkdWVl9tcVMxNDg3M0lRUlNsUTBNcEE1NWlFb0sxenBtcTl1aGFHNlpVLTd4M3JkWEtGLXY0d3hBQmRMTkpndHJYT2ZnNUFxaG5jSlItbHp4T2dydFFvVWV0QWlnMDlVbDg2b0Q4Zk1wWE1lQjVYZHhQUjM2Ylc5d2Q3NThGay1QdXh1ZDY5N1pXXzRDT0lEZlQ5d2t2MHlkcmV1aGFuNjM3ZF9QbDDSAdsBQVVfeXFMT1dWTWF3WUM4VkptVmhpeG9tQ2RoRkZxY2haclJCWm1zenUzOXdOSkZNdEVFR1pHVlZfbXFTMTQ4NzNJUVJTbFEwTXBBNTVpRW9LMXpwbXE5dWhhRzZaVS03eDNyZFhLRi12NHd4QUJkTE5KZ3RyWE9mZzVBcWhuY0pSLWx6eE9ncnRRb1VldEFpZzA5VWw4Nm9EOGZNcFhNZUI1WGR4UFIzNmJXOXdkNzU4RmstUHV4dWQ2OTdaV180Q09JRGZUOXdrdjB5ZHJldWhhbjYzN2RfUGww?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "cf_industries-2026-12-08-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Barclays maintains CF Industries Holdings at Overweight, raises price target to $140 from $135 - TradingView",
+      "companies": [
+        "cf_industries"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNQnJBUnpUbXBtZUJ5MUhLUFFIQ0pTMGduSXlHM3hZeUVHZHF0LUdoLWZWVlR1RXlSSmJrQk5WNnJ3Y0NPLTctbTdJTWRYWjBRQVJlWUUzaTJ1aVNIR241TGJFVjJlX0xWSnJLWXJSRjIwQ21FVzlJVlR6VEtscXZ2UHBGMzhNdWF4RnNoTXY2RUV4TVpxYVBjcklvdUlWekJnZlJkVXg1UHFLMlhjeE1mbDZKT2tPclFpb1BjWWJ4aFIwNVE4ZnFLb0szWHRCNTBONF9lVjhON2h1YXFJNDd6ekhxaEpIUWhyaHdZdDBVUFlPdy11V3lsR1pCTUVzSmJzUUE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "cf_industries-2026-12-08-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Barclays Adjusts CF Industries Price Target to $140 From $135 - marketscreener.com",
+      "companies": [
+        "cf_industries"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3JWazNtSTN5NUtDWmJYZk9FMHowQlJIZWhlaGQwSkVsMUE0SXRsX1V5djUtMWo1NExCUnFhX2I4cTFHdjM3OWNWQmN6Q2RpRjYzekNuUXUzV0pqSHc5RDJjOUhzTnlScDFfNERsVVloblFoWnU3VjlQb1BBN3ZYMkcyY3R3MXRIUkVCQzFJc08zRzRLbGZJeGdneldDcGh6dS1jTlZRczdvekhUUV9jSHR3?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "cf_industries-2026-12-08-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "CF Industries price target raised to $140 from $135 at Barclays - TipRanks",
+      "companies": [
+        "cf_industries"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeU1vUFZuNkRTUWFLZ0UyeWF2S25vY0JLLVJySTFxVGpRVGM4Nk1yT1lYUUlBVmR4QUZXcWZpdkxKVzcxMC1MQVd6eE9PcnppSEFQeTJLQnM0Z25HeGlVUzRtWkFneXI4d3RzdVJUMm51T3BfX0NVY3BwU3ZlSEFOWGtDbHJKRHZraEFzaGtVV2hQLWY5UnhEODVhd0RaSHEzUFBXS254bkVWaWlqbmlkUg?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 23,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "planting_season": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 23,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 21,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "cf_industries",
+        "count": 3
+      },
+      {
+        "id": "adm",
+        "count": 3
+      },
+      {
+        "id": "bunge",
+        "count": 2
+      },
+      {
+        "id": "cnhi",
+        "count": 2
+      },
+      {
+        "id": "nutrien",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 23
+      },
+      {
+        "id": "planting_season",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 373,
+    "dup_title": 178,
+    "too_old": 136,
+    "gate1_blocked": 3,
+    "gate2_blocked": 21,
+    "passed": 35,
+    "pass_rate": "17.9%",
+    "gate2_block_rate": "10.8%",
+    "gate2_samples": [
+      "What Nutrien Shareholders Got Right - Webull",
+      "Form 4 The Mosaic Company: Walter F. Precourt III (EVP - Operations) For: 1 December - Investing.com",
+      "The Mosaic Company (MOSC34.SA) Seasonal returns chart - Yahoo Finance UK",
+      "Yara International ASA (YARIY) Upgraded to Strong Buy: Here's What You Should Know - Yahoo! Finance ",
+      "Yara International (YARO.OL) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 23 則事件，焦點為CF、ADM、Bunge相關動態：「Tech company makes tracking milk simple」。主要關注主題為農業產業通用、種植季節，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Tech company makes tracking milk simple（農業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Beyond Nutrien: Small Cap Potash Stocks With Real Upside Potential - Simply W...（農業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

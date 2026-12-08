@@ -1,0 +1,16 @@
+{
+  "total_raw": 373,
+  "dup_title": 178,
+  "no_date": 0,
+  "too_old": 136,
+  "gate1_fail": 3,
+  "gate2_fail": 21,
+  "passed": 35,
+  "gate2_samples": [
+    "What Nutrien Shareholders Got Right - Webull",
+    "Form 4 The Mosaic Company: Walter F. Precourt III (EVP - Operations) For: 1 December - Investing.com",
+    "The Mosaic Company (MOSC34.SA) Seasonal returns chart - Yahoo Finance UK",
+    "Yara International ASA (YARIY) Upgraded to Strong Buy: Here's What You Should Know - Yahoo! Finance ",
+    "Yara International (YARO.OL) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
