@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T22:54:33.128771Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "adm-2026-12-09-010",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Archer Daniels Midland (NYSE:ADM) Lifts Its Earnings Goal On Crush Strength - Kalkine Media",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmlEUFo2N2JadmVGLUVWdks0a1AwY1RRMWVQd0JkaTl3ek43aTlzRFk2MmRNSGs1clU5MmpYeVRVUDU3Yy1uUUU1allIRGJZVFcyN1I2QTdiSUdwdm9GTGFjdDQ1ZVlWR1ZQeXNxMFN0Y1BKUHBDRFAyM0U4WE01OEtDMTR3M3Y3MXd2MjE5WGV0ajlORUFRRnJJeU8tRVJNTFFKb3NVTG5FekJoRkZJVXVWYnl3NkU?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "bunge-2026-12-09-011",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Is Bunge Global (NYSE:BG) Holding 5.7% Above Its 52-Week Low While the Profit Outlook Stays Unchanged? - kalkine.ca",
+      "companies": [
+        "bunge"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "natural_gas_feedstock",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT3gzeW5CYnhQV0lMUjllRzV6b0RHTkdkWVlNeGxCQ3dtUXlvLVF1VVF1YXNRMHpkR2NGdEZTSTRNVkV4WEVSYThVMVFIYjA5SWlrQnVhVHBXTTFtN0lTZGw0ZXBBa1U3cDVHSFhiYWNIeXFKWHlfWEdjdTE5ejAtbFZLMC1tWTRIX25Oc3pVQUhBM2lZU095a0tZN2lmZ2ZSUDFxZkx4cnYtQ2tHU3dkUW45RXJyRmQ5R3g1bHRCTVVBakY1V3N4OHRPTzc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "nutrien-2026-12-09-003",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Missouri sues Nutrien, Mosaic, CF, Koch and Yara over fertilizer prices - MLQ.ai",
+      "companies": [
+        "nutrien",
+        "cf_industries",
+        "mosaic",
+        "yara"
+      ],
+      "related": {
+        "customers": [
+          "cf_industries",
+          "yara"
+        ],
+        "suppliers": [
+          "nutrien"
+        ]
+      },
+      "topics": [
+        "fertilizer_price",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTElGby1IeGxsSmZPbVBac1hVbVVXYUJmbjRhYjVtXzlLRWN2cW9kMEg5WTNIWmx4X3dkaWVXcm5NVmljdDVFdFZXcjdKdzdwTlM2SGNidjliVzFnS1JBaWk2NzVrREdaRXRPTDJkR1Y4X2wyeTEybC1qdlBSVnVPLWRyMHdUT3o1THNTQ2pmWVdGd2M?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-09-024",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Digital twin tech helps plan ahead, prescribe answers",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://www.farmprogress.com/technology/digital-twin-tech-helps-plan-ahead-prescribe-answers"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-09-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Missouri Files Antitrust Suit Against Top Fertilizer Makers - Bloomberg",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWG9aaDE2d3hHTkhmSTZ6YzVoUzVsdUVKWkVLRU9pdGd0VWhRNU9UTW4tclRnU3NMa05iV2FzUDFONzRMQk9hQ01ZMXhwTVc2YS05cXlBWDRXT1B6TmVfWkJfOUNhX0drc3M3ajY4MWlRVlo1clA4ekl1TTNtdnpuMmdiaHB2VVBHX0E3cWwyLVpKR3BNRXhZN2tsUjVlOHN4Tkt1aXBzZUZwQ01adlVNY3ZDamlOd0paaDJwY2hHUQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 24,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.04,
+      "sentiment_7d_avg": null
+    },
+    "fertilizer_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "natural_gas_feedstock": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "planting_season": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "trade_policy": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 29,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 28,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "cf_industries",
+        "count": 4
+      },
+      {
+        "id": "bunge",
+        "count": 2
+      },
+      {
+        "id": "nutrien",
+        "count": 1
+      },
+      {
+        "id": "mosaic",
+        "count": 1
+      },
+      {
+        "id": "yara",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 24
+      },
+      {
+        "id": "planting_season",
+        "count": 5
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "fertilizer_price",
+        "count": 1
+      },
+      {
+        "id": "natural_gas_feedstock",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 371,
+    "dup_title": 174,
+    "too_old": 134,
+    "gate1_blocked": 2,
+    "gate2_blocked": 26,
+    "passed": 35,
+    "pass_rate": "17.8%",
+    "gate2_block_rate": "13.2%",
+    "gate2_samples": [
+      "Nutrien to cease Brazil operations - Argus (NYSE:NTR) - Seeking Alpha",
+      "What Nutrien Shareholders Got Right - Webull",
+      "Form 4 The Mosaic Company: Walter F. Precourt III (EVP - Operations) For: 1 December - Investing.com",
+      "The Mosaic Company (MOSC34.SA) Seasonal returns chart - Yahoo Finance UK",
+      "UPDATE: Industrial fire knocked down at CF Industries - Sarnia News Today"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 29 則事件，焦點為CF、Bunge、Nutrien Ltd相關動態：「Archer Daniels Midland (NYSE:ADM) Lifts Its Earnings Goal...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Archer Daniels Midland (NYSE:ADM) Lifts Its Earnings Goal On Crush Strength -...（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "Is Bunge Global (NYSE:BG) Holding 5.7% Above Its 52-Week Low While the Profit...（天然氣原料、法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "肥料價格話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

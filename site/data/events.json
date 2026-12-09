@@ -1,5 +1,571 @@
 [
   {
+    "id": "unknown-2027-01-07-001",
+    "date": "2027-01-07",
+    "companies": [],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "2027 Economic Outlook: What's ahead for row crop, livestock producers",
+    "summary": "Join agricultural economists Amy Hagerman, Oklahoma State University, and Steven Klose, Texas A&amp;M University, as they discuss the 2027 Economic Outlook for agriculture.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/farm-business/2027-economic-outlook-what-s-ahead-for-row-crop-livestock-producers",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-001",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Missouri Files Antitrust Suit Against Top Fertilizer Makers - Bloomberg",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNWG9aaDE2d3hHTkhmSTZ6YzVoUzVsdUVKWkVLRU9pdGd0VWhRNU9UTW4tclRnU3NMa05iV2FzUDFONzRMQk9hQ01ZMXhwTVc2YS05cXlBWDRXT1B6TmVfWkJfOUNhX0drc3M3ajY4MW",
+    "sources": [
+      {
+        "name": "nutrien",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWG9aaDE2d3hHTkhmSTZ6YzVoUzVsdUVKWkVLRU9pdGd0VWhRNU9UTW4tclRnU3NMa05iV2FzUDFONzRMQk9hQ01ZMXhwTVc2YS05cXlBWDRXT1B6TmVfWkJfOUNhX0drc3M3ajY4MWlRVlo1clA4ekl1TTNtdnpuMmdiaHB2VVBHX0E3cWwyLVpKR3BNRXhZN2tsUjVlOHN4Tkt1aXBzZUZwQ01adlVNY3ZDamlOd0paaDJwY2hHUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-002",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Top fertilizer makers face antitrust allegations from Missouri - Reuters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmdReEt0MjBfcy0zbk5xQ0lpLTZiR18wN2F3dzJTUkltZWMyS29uNGFKUEdjNkRwTVp4SmNVb01McVRacDhTTzJCZXd0WmZPLVQwZkpEcDBMaHVLcndiWk5TSVdlaGl4d19MeW9Raj",
+    "sources": [
+      {
+        "name": "nutrien",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmdReEt0MjBfcy0zbk5xQ0lpLTZiR18wN2F3dzJTUkltZWMyS29uNGFKUEdjNkRwTVp4SmNVb01McVRacDhTTzJCZXd0WmZPLVQwZkpEcDBMaHVLcndiWk5TSVdlaGl4d19MeW9RajhwWFVmZEJzNXlybGtYY1YyakFwUlZvLUoxdkl6UXpZc0t0cVdQa0Fod0NPcDFoQjdiRXFrQ3ZzTFFOUXpZUnkw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nutrien-2026-12-09-003",
+    "date": "2026-12-09",
+    "companies": [
+      "nutrien",
+      "cf_industries",
+      "mosaic",
+      "yara"
+    ],
+    "topics": [
+      "fertilizer_price",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Missouri sues Nutrien, Mosaic, CF, Koch and Yara over fertilizer prices - MLQ.ai",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOTElGby1IeGxsSmZPbVBac1hVbVVXYUJmbjRhYjVtXzlLRWN2cW9kMEg5WTNIWmx4X3dkaWVXcm5NVmljdDVFdFZXcjdKdzdwTlM2SGNidjliVzFnS1JBaWk2NzVrREdaRXRPTDJkR1",
+    "sources": [
+      {
+        "name": "nutrien",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTElGby1IeGxsSmZPbVBac1hVbVVXYUJmbjRhYjVtXzlLRWN2cW9kMEg5WTNIWmx4X3dkaWVXcm5NVmljdDVFdFZXcjdKdzdwTlM2SGNidjliVzFnS1JBaWk2NzVrREdaRXRPTDJkR1Y4X2wyeTEybC1qdlBSVnVPLWRyMHdUT3o1THNTQ2pmWVdGd2M?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-004",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "It’s unclear what sparked a fire at a Lambton County fertilizer manufacturer - CBC",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOYk40cWtUaWU3ZG5Idl9ra0ZuTEoxR1p4MDMyMkgzU0Nmanp1c0Ixd3NGdkJOeG1pd2ZEVGh4OUYyOVZNZWpWV2E2djhlN2FxZlFrbmYweS02N3VPY1F1SUZFbURHb1BEQkxqM1pDTU",
+    "sources": [
+      {
+        "name": "cf_industries",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYk40cWtUaWU3ZG5Idl9ra0ZuTEoxR1p4MDMyMkgzU0Nmanp1c0Ixd3NGdkJOeG1pd2ZEVGh4OUYyOVZNZWpWV2E2djhlN2FxZlFrbmYweS02N3VPY1F1SUZFbURHb1BEQkxqM1pDTUQ3ZHlNdV9lUDRtdGR6WEpNNE9HRHVQREJ5ek9lT3haTHQ5SFVaTzZNRTA0aUVEU1h3eUdJdS10NDA1REpa?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cf_industries-2026-12-09-005",
+    "date": "2026-12-09",
+    "companies": [
+      "cf_industries"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Industrial fire at CF Industries facility in St. Clair Township - CTV News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOeHVraE90RklJYTNVbDJZdlVzVlcwX1VSVnM1d2Q3OHI5cnY4c1k2ekh5czlzOVllYTZZbXVBUWxJWTN5czM1ZjY3cjZjVDVBVTNOX2lVWWRxWWZiQkZ6MzM5QndpUmVwY3JVLVJLRm",
+    "sources": [
+      {
+        "name": "cf_industries",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeHVraE90RklJYTNVbDJZdlVzVlcwX1VSVnM1d2Q3OHI5cnY4c1k2ekh5czlzOVllYTZZbXVBUWxJWTN5czM1ZjY3cjZjVDVBVTNOX2lVWWRxWWZiQkZ6MzM5QndpUmVwY3JVLVJLRmk0VkVtaUp2VzVvSGJCNjhsczZOZm11OXB6NDhDMmdjc2JQN3VBMWtyMTRXRnE0YUdaektJ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cf_industries-2026-12-09-006",
+    "date": "2026-12-09",
+    "companies": [
+      "cf_industries"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "No injuries reported after fire at CF Industries - Petrolia Lambton Independent",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUlkcUpqcUVheXliMmlSbHJadkljZExzZ1BiZHBzb2d2MGlLNGNVMW9NSmxTcnFweFhwQ3pOd1RHeTNHdDJ6N2huMV82QmJDQWRnLWt3Zk0xVUJTODJ1dmtiX2E5QXh6eGU4eE1pST",
+    "sources": [
+      {
+        "name": "cf_industries",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeUlkcUpqcUVheXliMmlSbHJadkljZExzZ1BiZHBzb2d2MGlLNGNVMW9NSmxTcnFweFhwQ3pOd1RHeTNHdDJ6N2huMV82QmJDQWRnLWt3Zk0xVUJTODJ1dmtiX2E5QXh6eGU4eE1pSTNOQ0hXV050ZDl3aURBUkJjZllNQkF3V3VSVUNoeHlVUzd2OWdNQTUxeUxYY0ZwcGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cf_industries-2026-12-09-007",
+    "date": "2026-12-09",
+    "companies": [
+      "cf_industries"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "No injuries reported following fire at CF Industries complex in St. Clair Township - The Sydenham Current",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNVmFmZ1BEZFp6THprSGpsNlJ6b1dTcGlNYUhoY0w3dE52YnFfSEswNG5QSlZraXh2YmtXd3V0T2pHVjJmXzVYS3dZOFh5dnh0U0VwYTNPNXFOOGktc2ZMQTFkaVdCbUR2UkJiMWRZMl",
+    "sources": [
+      {
+        "name": "cf_industries",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVmFmZ1BEZFp6THprSGpsNlJ6b1dTcGlNYUhoY0w3dE52YnFfSEswNG5QSlZraXh2YmtXd3V0T2pHVjJmXzVYS3dZOFh5dnh0U0VwYTNPNXFOOGktc2ZMQTFkaVdCbUR2UkJiMWRZMlBON240NFB6NzJTOU5GWlNib1dzdllrTDhVY0tMb1h1VGpWS1lEWEJnZUlYUTJ3Z2MwTEVCcWNvbmxhb2Y2cXFvdU82MHBmWWFwMWU0Yg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-008",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Pioneer Petitions USDA to Approve Corn With Fern-Derived Pest Protection - Global Agriculture",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNc2ZiRy05RG83ZHhLODlpOXZWUUIxN09lRFliTjctUENadW5rYmtfYmlGV3FhY3d3ZG56bzh1elYtOEZwWGlDLUJROW9QeGVObDRqRTVZWkdqTG5oWHNVV09Bb0cwb01VblRFWWV3QU",
+    "sources": [
+      {
+        "name": "corteva",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc2ZiRy05RG83ZHhLODlpOXZWUUIxN09lRFliTjctUENadW5rYmtfYmlGV3FhY3d3ZG56bzh1elYtOEZwWGlDLUJROW9QeGVObDRqRTVZWkdqTG5oWHNVV09Bb0cwb01VblRFWWV3QU1FbldYaFRYZFdKRlJJODFEYS1ydzY2VElESnAxQml1VmtwdzI1SGZIV2NqZWxFQ2hGbWxnQjRJbXJHa0tqX2ZPU0Q1R2lBcEZGUjFyOUY3MGkzZVJuODg2WnBR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "fmc-2026-12-09-009",
+    "date": "2026-12-09",
+    "companies": [
+      "fmc"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "FMC shares gain more than 3% after tentative stabilization in volatile trading - Traders Union",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxONUdFQjhwWmRZVHYxcmFGSlZCS0ZiVWVCcE9ObDQ4RXpzdk1hdXVaR0dDeVR2MUl5X0NMeUV0MWJtMzJQODdrQlVXRGptVjc0Z1dkOUtaMjhJMGg4ZkJMS3lqQ1pmdGYtdlltMzVpVW",
+    "sources": [
+      {
+        "name": "fmc",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONUdFQjhwWmRZVHYxcmFGSlZCS0ZiVWVCcE9ObDQ4RXpzdk1hdXVaR0dDeVR2MUl5X0NMeUV0MWJtMzJQODdrQlVXRGptVjc0Z1dkOUtaMjhJMGg4ZkJMS3lqQ1pmdGYtdlltMzVpVW55alZLUEk2eXFSQzBEUkFnU1JzV2ZQWFJpZVdadlctbE92bXpf?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adm-2026-12-09-010",
+    "date": "2026-12-09",
+    "companies": [
+      "adm"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Archer Daniels Midland (NYSE:ADM) Lifts Its Earnings Goal On Crush Strength - Kalkine Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmlEUFo2N2JadmVGLUVWdks0a1AwY1RRMWVQd0JkaTl3ek43aTlzRFk2MmRNSGs1clU5MmpYeVRVUDU3Yy1uUUU1allIRGJZVFcyN1I2QTdiSUdwdm9GTGFjdDQ1ZVlWR1ZQeXNxMF",
+    "sources": [
+      {
+        "name": "adm",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmlEUFo2N2JadmVGLUVWdks0a1AwY1RRMWVQd0JkaTl3ek43aTlzRFk2MmRNSGs1clU5MmpYeVRVUDU3Yy1uUUU1allIRGJZVFcyN1I2QTdiSUdwdm9GTGFjdDQ1ZVlWR1ZQeXNxMFN0Y1BKUHBDRFAyM0U4WE01OEtDMTR3M3Y3MXd2MjE5WGV0ajlORUFRRnJJeU8tRVJNTFFKb3NVTG5FekJoRkZJVXVWYnl3NkU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "bunge-2026-12-09-011",
+    "date": "2026-12-09",
+    "companies": [
+      "bunge"
+    ],
+    "topics": [
+      "natural_gas_feedstock",
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Is Bunge Global (NYSE:BG) Holding 5.7% Above Its 52-Week Low While the Profit Outlook Stays Unchanged? - kalkine.ca",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNT3gzeW5CYnhQV0lMUjllRzV6b0RHTkdkWVlNeGxCQ3dtUXlvLVF1VVF1YXNRMHpkR2NGdEZTSTRNVkV4WEVSYThVMVFIYjA5SWlrQnVhVHBXTTFtN0lTZGw0ZXBBa1U3cDVHSFhiYW",
+    "sources": [
+      {
+        "name": "bunge",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNT3gzeW5CYnhQV0lMUjllRzV6b0RHTkdkWVlNeGxCQ3dtUXlvLVF1VVF1YXNRMHpkR2NGdEZTSTRNVkV4WEVSYThVMVFIYjA5SWlrQnVhVHBXTTFtN0lTZGw0ZXBBa1U3cDVHSFhiYWNIeXFKWHlfWEdjdTE5ejAtbFZLMC1tWTRIX25Oc3pVQUhBM2lZU095a0tZN2lmZ2ZSUDFxZkx4cnYtQ2tHU3dkUW45RXJyRmQ5R3g1bHRCTVVBakY1V3N4OHRPTzc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "bunge-2026-12-09-012",
+    "date": "2026-12-09",
+    "companies": [
+      "bunge"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Bunge Global (NYSE:BG) Nearly Doubles Net Income As Viterra Starts To Pay Off - Kalkine Media",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjdya3VSNVhWWldVemVYWXhGVlA1SGduQy1FeFFReHM3b29JX050ZU5yamlGLVJibjdaUENxLW5xdThCYjVKOG9CZFpZajUtSl8zZXVwWjlVRDhUQ0p1MzJqTE93d05yVEs0Q3RCYk",
+    "sources": [
+      {
+        "name": "bunge",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjdya3VSNVhWWldVemVYWXhGVlA1SGduQy1FeFFReHM3b29JX050ZU5yamlGLVJibjdaUENxLW5xdThCYjVKOG9CZFpZajUtSl8zZXVwWjlVRDhUQ0p1MzJqTE93d05yVEs0Q3RCYkk5dms0VU84eDg1eGZuZk1TSnN5SzBiSk1mZGUzWGw0d2czbERaMTlUVTBGenlKQXZEU29OS0NkTUtsQTBZYmgyXzN3MzdFOGJqR0E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cnhi-2026-12-09-013",
+    "date": "2026-12-09",
+    "companies": [
+      "cnhi"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "CNH Names Alvaro Pacini President, Latin America - GlobeNewswire",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSVA2ZkoyRDBkUHJ1ZU40a1hWTGhTRlBoeHZJcldOU3pLRC1RZ0RHbUZsTFFxQjFnNHFRWHBZWDRuSWVRd3diS1RCOURBTEVvQ3pnWGoxaXJTSHJVM29mRVowSWk0MXlmUXROSlRBWn",
+    "sources": [
+      {
+        "name": "cnhi",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSVA2ZkoyRDBkUHJ1ZU40a1hWTGhTRlBoeHZJcldOU3pLRC1RZ0RHbUZsTFFxQjFnNHFRWHBZWDRuSWVRd3diS1RCOURBTEVvQ3pnWGoxaXJTSHJVM29mRVowSWk0MXlmUXROSlRBWnhwS3VIbEVoME1hUS00STRseE54ZmRnQjQ4ME1BOUFtSlhYTm12RFlMRlRwc2FnS0V5N3VscFZIVUR1SUtHZV9EckJjTU53Z0tLQmg4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-014",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Will December’s WASDE be naughty or nice?",
+    "summary": "Afternoon Market Recap: Traders finish squaring positions ahead of USDA’s next big report.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-015",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "planting_season",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Is your next gen the farm’s grain marketing weapon?",
+    "summary": "Ag Marketing IQ In Depth: To plot out postharvest marketing strategy and prep for 2027, loop in the next generation, set price floors and watch headlines and the weather in China and South America.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/marketing/is-your-next-gen-the-farm-s-grain-marketing-weapon-",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-016",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Vaden expects busy year at USDA",
+    "summary": "Truth on the Ground: Deputy Secretary of Agriculture Stephen Vaden stops by to discuss the latest USDA priorities.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/farm-policy/vaden-expects-busy-year-at-usda",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-017",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "planting_season",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Time to call it a day on ‘one-and-done’ ag policy",
+    "summary": "Morning Market Analysis: Corn futures extended this week’s slide and dropped to two-week lows overnight ahead of Thursday’s USDA report; wheat hit lows for the year.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-018",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "planting_season",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Reservoir Farms tests ag robots on real cropland",
+    "summary": "Farm Progress America: California ag-tech incubator Reservoir Farms gives startups real farmland to test harvest robotics before costly commercial launch.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/tv-and-radio/reservoir-farms-tests-ag-robots-on-real-cropland",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-019",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Compost or manure: Which is better for soil health?",
+    "summary": "South Dakota farmer learns compost brings distinct advantages, but it also has a learning curve, and field testing is needed first.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/soil-health/compost-or-manure-which-is-better-for-soil-health-",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-020",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "planting_season",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Is your soil sitting on a tax break you’re missing?",
+    "summary": "Above+Beyond the Harvest: Ask these 5 questions about a residual fertility deduction at tax time.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/farm-policy/is-your-soil-sitting-on-a-tax-break-you-re-missing-",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-021",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "trade_policy",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "More tariff relief available for New York farmers",
+    "summary": "Northeast Bits: Vouchers available to Chesapeake Bay watershed farmers to implement nitrogen reduction practices; Penn State joins partnership to address stress.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/farm-policy/more-tariff-relief-available-for-new-york-farmers",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-022",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Why ‘steady Eddie’ corn hybrids deserve another look",
+    "summary": "A Missouri variety-testing specialist explains why consistent performance under tough conditions can be more valuable than chasing top yields.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/corn/why-steady-eddie-corn-hybrids-deserve-another-look",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-023",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Why you need to double-check 2027 soybean seed germination",
+    "summary": "Extreme weather left its mark on Midwest soybean quality this year. Here’s what farmers can do to protect their 2027 crop before planting.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/soybean/why-you-need-to-double-check-2027-soybean-seed-germination",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-024",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Digital twin tech helps plan ahead, prescribe answers",
+    "summary": "Video: Danny May thought his cotton was a total loss, but the data generated by the digital twin, machine learning technology developed by Texas A&amp;M AgriLife researchers, determined otherwise.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/technology/digital-twin-tech-helps-plan-ahead-prescribe-answers",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-025",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Eye on the prize: Barn cameras are calving-time lifesavers",
+    "summary": "Off-site monitoring of livestock through barn and security cameras is nothing new, but which monitoring components work best for your herd?",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/livestock/eye-on-the-prize-barn-cameras-are-calving-time-lifesavers",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-026",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Iowa agriculture knows how to throw a birthday party",
+    "summary": "Fall event honoring America’s 250th birthday showcased Iowa’s deep-rooted agricultural history.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/farm-shows/iowa-agriculture-knows-how-to-throw-a-birthday-party",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-027",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Digital twin could ease decisions, save industry money",
+    "summary": "Digital twin technology can not only pinpoint and prescribe field solutions grid by grid but also predict yields early in the season, information that benefits both the grower and the rest of the supp",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/technology/digital-twin-could-ease-decisions-save-industry-money",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-09-028",
+    "date": "2026-12-09",
+    "companies": [],
+    "topics": [
+      "planting_season",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Up in flames: Why risk management is so important for harvested cotton",
+    "summary": "Cotton is combustible, and fires are expected. Preventative measures and following insurance protocols are key to managing risk associated with your harvested crop.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/cotton/up-in-flames-why-risk-management-is-so-important-for-harvested-cotton",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "deere-2026-12-09-029",
+    "date": "2026-12-09",
+    "companies": [
+      "deere"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "John Deere bets on AI-powered crop vision",
+    "summary": "John Deere taps Orchard AI’s vehicle-mounted cameras to deliver precise, data-driven crop insights for growers.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/technology/john-deere-bets-on-ai-powered-crop-vision",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "nutrien-2026-12-08-001",
     "date": "2026-12-08",
     "companies": [
@@ -433,6 +999,82 @@
       {
         "name": "farm_progress",
         "url": "https://www.farmprogress.com/farming-equipment/-sugar-baby-caterpillar-s-dw6-tractor-hides-tough-hauling-history",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cf_industries-2026-12-08-024",
+    "date": "2026-12-08",
+    "companies": [
+      "cf_industries"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Yazoo County drills for worst-case scenario at CF Industries plant - WAPT",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQQWRjT2ZmZjBzb2FjdHhKampKQ0E1ckVidlZ5ajJLOWlXeEVCUldQSC1aaFVxeDI2YmZHdmpDVTZ6Z1ZuOHlkMURBV2FyQmViS0dHaWc4M0xrekc3bmpkdlc3V0plZ0NqVFBESzVnd2",
+    "sources": [
+      {
+        "name": "cf_industries",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQWRjT2ZmZjBzb2FjdHhKampKQ0E1ckVidlZ5ajJLOWlXeEVCUldQSC1aaFVxeDI2YmZHdmpDVTZ6Z1ZuOHlkMURBV2FyQmViS0dHaWc4M0xrekc3bmpkdlc3V0plZ0NqVFBESzVnd2JBdUZGc2hGaW1qSnBxUnp3VkVHc0w5dVJ0Rmc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "yara-2026-12-08-025",
+    "date": "2026-12-08",
+    "companies": [
+      "yara"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Yara International ASA (IU2.HA) interactive stock chart - Yahoo Finance Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WblloMUJMSmxPNXAyc2xuUC1xakoxOHk5aWw3TWhrMF9YNzdaUjdZdkJXeEo4enFnTGdZUHo5TzBPZnFSTndnc1JfNnZ2WHlkcTJ2Y21UTkgzdW1T?oc=5\" target=\"_blank\">Yar",
+    "sources": [
+      {
+        "name": "yara",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WblloMUJMSmxPNXAyc2xuUC1xakoxOHk5aWw3TWhrMF9YNzdaUjdZdkJXeEo4enFnTGdZUHo5TzBPZnFSTndnc1JfNnZ2WHlkcTJ2Y21UTkgzdW1T?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "bunge-2026-12-08-026",
+    "date": "2026-12-08",
+    "companies": [
+      "bunge"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Barclays Adjusts Bunge Global Price Target to $135 From $150 - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPdGlZU01aSXRLSnhLLVozWjZBN2tYMUxGRXhaRjZxQ2FTeFB4UmtVeXpRRTc4eFNiNldhNFp4Sm9Telo5REk3blNwR3F5emVCUWhseUlVeGtrRWZPUGstaFhmdEs3LXZRbkRNakNVN1",
+    "sources": [
+      {
+        "name": "bunge",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdGlZU01aSXRLSnhLLVozWjZBN2tYMUxGRXhaRjZxQ2FTeFB4UmtVeXpRRTc4eFNiNldhNFp4Sm9Telo5REk3blNwR3F5emVCUWhseUlVeGtrRWZPUGstaFhmdEs3LXZRbkRNakNVN1JRNDZKaEFLUHFKbGNHbzhlR21LTVctSVpuWTNhNDUtRkQ4U3BqQjdxZW1PamtSNzFEcjJQQw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-08-027",
+    "date": "2026-12-08",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Saskatchewan invests $750,000 in agricultural technology to improve crop production and farm efficiency - SwiftCurrentOnline",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX2gtclYwdEEwaEI2b0paYThaMDcza0tJYm1hbUNnVS1UZW5zUDgzZkhrOTViMFpMazZhNktzSHB1d1RJNGN3aVJ1MVo3aVJyaWtBc0lYNTFvTmc3N0xZVExIWVJuVWFRU0ZOX0dYZ1",
+    "sources": [
+      {
+        "name": "google_news_agriculture",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX2gtclYwdEEwaEI2b0paYThaMDcza0tJYm1hbUNnVS1UZW5zUDgzZkhrOTViMFpMazZhNktzSHB1d1RJNGN3aVJ1MVo3aVJyaWtBc0lYNTFvTmc3N0xZVExIWVJuVWFRU0ZOX0dYZ1FqWmNwbE00QVNRV1VHWVpIcU13V0Z6STR0SFNxbDZPN0MtazhZR2ljTGh3VERoeWtScW0tMU9EcjFOb0Vhc1AwOXQ5RlNjNWpiS05vRm1fNUJhb2NSanJxSzFBclFEVDNBSE8tbklReUU?oc=5",
         "type": "rss"
       }
     ]
@@ -1294,6 +1936,26 @@
       {
         "name": "bunge",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TT1g0R1d2Mk5lcktuMjV1R0VjeE5NWXAtNHZxYTdTM0lxbkdhQzQybEtqckRkMEdGMHVtVnBjNXozMHZ2MndtaWs0MUVBMzYtMDdnXzZXckdPeVFtTlBRMWwzRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nutrien-2026-12-04-025",
+    "date": "2026-12-04",
+    "companies": [
+      "nutrien"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Nutrien Stock Faces Selling Pressure as Fertilizer Market Uncertainty and Operating Risks Weigh on Sentiment - kalkine.ca",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVndoLXM5ZHFmQk9uMmZRVmxkbVllaTJ3ZDkwRXFweldnYnQ3dmxBc1JXM1ZUcnN4bGlEdjMxckNUN0Nqc0pDdTVlOGFfSi11cl9NcnpiVGZ2eHE2bTJtM3VhREtyeEs1VVhZTEdzLX",
+    "sources": [
+      {
+        "name": "nutrien",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVndoLXM5ZHFmQk9uMmZRVmxkbVllaTJ3ZDkwRXFweldnYnQ3dmxBc1JXM1ZUcnN4bGlEdjMxckNUN0Nqc0pDdTVlOGFfSi11cl9NcnpiVGZ2eHE2bTJtM3VhREtyeEs1VVhZTEdzLXcwUU9mQ1c1Y0twVTN5XzhIOXNSb0hLcWpULVY0UGI3NDBaQkQxbU9iQnhIbEhuRW9NdlRVTHFNcnlTblMzT09SaUo3VHFYLWt3VDdycjNNQ0NXclBxb0pLMC02MmVBcVRIS2MwU3Z3?oc=5",
         "type": "rss"
       }
     ]
