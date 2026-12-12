@@ -1,0 +1,16 @@
+{
+  "total_raw": 372,
+  "dup_title": 175,
+  "no_date": 0,
+  "too_old": 140,
+  "gate1_fail": 2,
+  "gate2_fail": 25,
+  "passed": 30,
+  "gate2_samples": [
+    "Nutrien to cease Brazil operations - Argus (NYSE:NTR) - Seeking Alpha",
+    "The Mosaic Company (MOS) options chain - Yahoo Finance Australia",
+    "Form 4 The Mosaic Company: Walter F. Precourt III (EVP - Operations) For: 1 December - Investing.com",
+    "Industrial fire knocked down at CF Industries - Sarnia News Today",
+    "Fire at CF Industries starts in start up heater - Petrolia Lambton Independent"
+  ]
+}
