@@ -4,7 +4,7 @@
     "start": "2026-12-06",
     "end": "2026-12-12"
   },
-  "generated_at": "2026-12-12T00:57:50.685648Z",
+  "generated_at": "2026-12-12T23:29:43.457549Z",
   "highlights": [
     {
       "rank": 1,
@@ -18,10 +18,10 @@
   "anomalies_7d": [],
   "topic_7d_summary": {
     "industry_general": {
-      "this_week": 58,
+      "this_week": 62,
       "last_week": 47,
-      "week_over_week_change": "+23%",
-      "sentiment_this_week": -0.03
+      "week_over_week_change": "+32%",
+      "sentiment_this_week": -0.02
     },
     "crop_price": {
       "this_week": 1,
@@ -64,15 +64,15 @@
     "kubota": {
       "event_count": 1,
       "sentiment_avg": 0.0,
-      "rank": 6
+      "rank": 7
     },
     "nutrien": {
-      "event_count": 2,
+      "event_count": 3,
       "sentiment_avg": 0.0,
-      "rank": 5
+      "rank": 4
     },
     "cf_industries": {
-      "event_count": 7,
+      "event_count": 8,
       "sentiment_avg": 0.0,
       "rank": 1
     },
@@ -89,17 +89,17 @@
     "cnhi": {
       "event_count": 3,
       "sentiment_avg": 0.0,
-      "rank": 4
+      "rank": 5
     },
     "mosaic": {
       "event_count": 1,
       "sentiment_avg": 0.0,
-      "rank": 7
+      "rank": 8
     },
     "yara": {
-      "event_count": 1,
+      "event_count": 2,
       "sentiment_avg": 0.0,
-      "rank": 8
+      "rank": 6
     },
     "fmc": {
       "event_count": 1,
@@ -115,9 +115,9 @@
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 138,
+        "this": 145,
         "last": 150,
-        "change_pct": -8.0
+        "change_pct": -3.3
       }
     }
   },
@@ -134,7 +134,7 @@
     },
     {
       "date": "2026-12-08",
-      "event_count": 28,
+      "event_count": 29,
       "sentiment_avg": 0.0
     },
     {
@@ -144,33 +144,33 @@
     },
     {
       "date": "2026-12-10",
-      "event_count": 32,
+      "event_count": 33,
       "sentiment_avg": 0.0
     },
     {
       "date": "2026-12-11",
-      "event_count": 23,
+      "event_count": 24,
       "sentiment_avg": -0.02
     },
     {
       "date": "2026-12-12",
-      "event_count": 0,
+      "event_count": 4,
       "sentiment_avg": 0.0
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-06 ~ 2026-12-12）共 138 則事件，重點為「DNA tools are reshaping modern cattle breeding」。農業產業通用、種植季節、法說會為本週焦點話題。",
+    "summary": "本週（2026-12-06 ~ 2026-12-12）共 145 則事件，重點為「DNA tools are reshaping modern cattle breeding」。農業產業通用、種植季節、法說會為本週焦點話題。",
     "watchlist": [
       {
+        "company": "Nutrien Ltd",
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
         "company": "CF",
-        "reason": "本週出現 7 則相關事件，為高關注企業，動態頻繁。"
+        "reason": "本週出現 8 則相關事件，為高關注企業，動態頻繁。"
       },
       {
         "company": "ADM",
-        "reason": "本週出現 4 則相關事件，為高關注企業，動態頻繁。"
-      },
-      {
-        "company": "Bunge",
         "reason": "本週出現 4 則相關事件，為高關注企業，動態頻繁。"
       }
     ]
