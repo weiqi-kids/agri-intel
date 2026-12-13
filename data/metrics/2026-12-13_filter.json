@@ -1,0 +1,16 @@
+{
+  "total_raw": 372,
+  "dup_title": 199,
+  "no_date": 0,
+  "too_old": 142,
+  "gate1_fail": 2,
+  "gate2_fail": 23,
+  "passed": 6,
+  "gate2_samples": [
+    "Nutrien to cease Brazil operations - Argus (NYSE:NTR) - Seeking Alpha",
+    "The Mosaic Company (MOS) options chain - Yahoo Finance Australia",
+    "CF Industries: Downgrading To Hold As Pricing Falters - Seeking Alpha",
+    "UPDATE: Industrial fire knocked down at CF Industries - Sarnia News Today",
+    "CF Industries Holdings Inc (CF) Financials: Income Statement, Balance Sheet and Cash Flow - TechGrap"
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T23:29:42.631303+00:00",
+  "updated_at": "2026-12-13T23:19:06.190269+00:00",
   "companies": {
     "nutrien": {
       "name": "Nutrien",
@@ -413,6 +413,19 @@
           "shares": 1314,
           "pct_held": 0.0,
           "value": 504050
+        }
+      ]
+    },
+    "oci": {
+      "name": "OCI N.V.",
+      "short_name": "OCI",
+      "ticker": "OCI.AS",
+      "holders": [
+        {
+          "holder": "Pacer Advisors, Inc.",
+          "shares": 488,
+          "pct_held": 0.0,
+          "value": 2021
         }
       ]
     },
