@@ -1,0 +1,16 @@
+{
+  "total_raw": 314,
+  "dup_title": 147,
+  "no_date": 0,
+  "too_old": 134,
+  "gate1_fail": 1,
+  "gate2_fail": 12,
+  "passed": 20,
+  "gate2_samples": [
+    "The Mosaic Company (MOS) options chain - Yahoo Finance Australia",
+    "LAC or SQM: Which Lithium Pick Looks Better Heading Into 2027? - TradingView",
+    "EFG Hermes advises Orascom Construction on completed OCI combination - Daily News Egypt",
+    "EFG Hermes advises Orascom Construction on all-share combination with OCI N.V. - Zawya",
+    "FMC Shareholder Alert: January 19, 2027 Lead Plaintiff Deadline in FMC Corporation Securities Class "
+  ]
+}
