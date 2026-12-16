@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:19:14.985489Z",
+  "generated_at": "2026-12-16T18:31:44.634332Z",
   "top_events": [
     {
       "rank": 1,
@@ -26,12 +26,97 @@
         "score": 0.0
       },
       "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWVSLWJoRHp0b2dPTWxjX0lWOXI2MXoxazR6R0VndGV0cVNzOVRwb0hXSUVFYlhEZzhuRG52ZlNpSFQyVUtfVnltTEFjXzhQVnEwS05mOWhNVEd5N0JYdlpMdGkzTkFITkZ3OGJFbWptbXdMR0Q3Z0YtT0pNbm5naGR2aDFBS2ZqeG1KTmd6Z19NaHh4RW5zSGx3OGRXdnN4MUdtZW1kNng0TG04N25KTTJvLTFWQQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-16-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Organic rice study aims to boost profitability, resolve challenges",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/rice/organic-rice-study-aims-to-boost-profitability-resolve-challenges"
+    },
+    {
+      "rank": 3,
+      "event_id": "taifer-2026-12-16-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Taiwan Fertilizer secures rights to Japanese farming technology - Taiwan News",
+      "companies": [
+        "taifer"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kSGRPeFpCem90dDFMYWlDWjVfYnFNbGMwY0E3U0Y4LTIwWGlkWDVacUpvZEZFYUpTMmtuSVVwajVwM0E1TEhwVVRNMTd1VU5hOHItU090ZXo?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-16-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Save the date, farmers: Key ag items for your 2027 watchlist",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-16-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Seed banks face 112-year backlog as funding, staff fall",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/tv-and-radio/seed-banks-face-112-year-backlog-as-funding-staff-fall"
     }
   ],
   "anomalies": [],
   "topic_trends": {
     "earnings": {
-      "today": 1,
+      "today": 2,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
@@ -41,6 +126,16 @@
       "sentiment_7d_avg": null
     },
     "industry_general": {
+      "today": 14,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "crop_price": {
       "today": 1,
       "7d_avg": 0,
       "30d_avg": 0,
@@ -53,38 +148,42 @@
   },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 1,
+    "total_events": 14,
     "sentiment_distribution": {
       "positive": 0,
-      "neutral": 1,
+      "neutral": 14,
       "negative": 0
     },
     "top_companies": [
       {
         "id": "taifer",
-        "count": 1
+        "count": 2
       }
     ],
     "top_topics": [
       {
-        "id": "earnings",
-        "count": 1
+        "id": "industry_general",
+        "count": 14
       },
       {
-        "id": "industry_general",
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "crop_price",
         "count": 1
       }
     ]
   },
   "filter_audit": {
-    "total_raw": 334,
-    "dup_title": 150,
-    "too_old": 132,
-    "gate1_blocked": 6,
-    "gate2_blocked": 13,
-    "passed": 33,
-    "pass_rate": "17.9%",
-    "gate2_block_rate": "7.1%",
+    "total_raw": 552,
+    "dup_title": 254,
+    "too_old": 217,
+    "gate1_blocked": 10,
+    "gate2_blocked": 23,
+    "passed": 48,
+    "pass_rate": "16.1%",
+    "gate2_block_rate": "7.7%",
     "gate2_samples": [
       "Mosaic: A Brutal Downcycle Is Creating A Long-Term Buying Opportunity (NYSE:MOS) - Seeking Alpha",
       "LAC or SQM: Which Lithium Pick Looks Better Heading Into 2027? - TradingView",
@@ -95,15 +194,19 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "今日共 1 則事件，焦點為Taiwan Fertilizer相關動態：「Taiwan Fertilizer stock: November revenue up 0.36% - AD H...」。主要關注主題為法說會、農業產業通用，市場情緒中性。",
+    "summary": "今日共 14 則事件，焦點為Taiwan Fertilizer相關動態：「Taiwan Fertilizer stock: November revenue up 0.36% - AD H...」。主要關注主題為農業產業通用、法說會、農作物價格，市場情緒中性。",
     "signals": [
       {
         "text": "Taiwan Fertilizer stock: November revenue up 0.36% - AD HOC NEWS（法說會、農業產業通用）",
         "level": "yellow"
       },
       {
-        "text": "Taiwan Fertilizer為今日主要關注企業。",
-        "level": "green"
+        "text": "Organic rice study aims to boost profitability, resolve challenges（法說會、農業產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "農作物價格話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
       }
     ]
   },

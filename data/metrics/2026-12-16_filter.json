@@ -1,11 +1,11 @@
 {
-  "total_raw": 334,
-  "dup_title": 150,
+  "total_raw": 552,
+  "dup_title": 254,
   "no_date": 0,
-  "too_old": 132,
-  "gate1_fail": 6,
-  "gate2_fail": 13,
-  "passed": 33,
+  "too_old": 217,
+  "gate1_fail": 10,
+  "gate2_fail": 23,
+  "passed": 48,
   "gate2_samples": [
     "Mosaic: A Brutal Downcycle Is Creating A Long-Term Buying Opportunity (NYSE:MOS) - Seeking Alpha",
     "LAC or SQM: Which Lithium Pick Looks Better Heading Into 2027? - TradingView",
