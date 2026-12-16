@@ -1,50 +1,50 @@
 {
   "nutrien": {
     "earliest": "2018-01-02",
-    "latest": "2026-12-14",
-    "count": 2250,
+    "latest": "2026-12-15",
+    "count": 2251,
     "history_complete": true
   },
   "mosaic": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "icl": {
     "earliest": "2005-03-22",
-    "latest": "2026-12-14",
-    "count": 5468,
+    "latest": "2026-12-15",
+    "count": 5469,
     "history_complete": true
   },
   "kpluss": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6888,
+    "latest": "2026-12-15",
+    "count": 6889,
     "history_complete": true
   },
   "sqm": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "intrepid": {
     "earliest": "2008-04-22",
-    "latest": "2026-12-14",
-    "count": 4692,
+    "latest": "2026-12-15",
+    "count": 4693,
     "history_complete": true
   },
   "cf_industries": {
     "earliest": "2005-08-11",
-    "latest": "2026-12-14",
-    "count": 5369,
+    "latest": "2026-12-15",
+    "count": 5370,
     "history_complete": true
   },
   "yara": {
     "earliest": "2004-03-24",
-    "latest": "2026-12-14",
-    "count": 5732,
+    "latest": "2026-12-15",
+    "count": 5733,
     "history_complete": true
   },
   "oci": {
@@ -55,62 +55,62 @@
   },
   "taifer": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-15",
-    "count": 6702,
+    "latest": "2026-12-16",
+    "count": 6703,
     "history_complete": true
   },
   "corteva": {
     "earliest": "2019-05-24",
-    "latest": "2026-12-14",
-    "count": 1900,
+    "latest": "2026-12-15",
+    "count": 1901,
     "history_complete": true
   },
   "fmc": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "deere": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "agco": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "adm": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-14",
-    "count": 6778,
+    "latest": "2026-12-15",
+    "count": 6779,
     "history_complete": true
   },
   "bunge": {
     "earliest": "2001-08-02",
-    "latest": "2026-12-14",
-    "count": 6379,
+    "latest": "2026-12-15",
+    "count": 6380,
     "history_complete": true
   },
   "kubota": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-15",
-    "count": 6722,
+    "latest": "2026-12-16",
+    "count": 6723,
     "history_complete": true
   },
   "etf_moo": {
     "earliest": "2007-09-05",
-    "latest": "2026-12-14",
-    "count": 4850,
+    "latest": "2026-12-15",
+    "count": 4851,
     "history_complete": true
   },
   "etf_dba": {
     "earliest": "2007-01-05",
-    "latest": "2026-12-14",
-    "count": 5017,
+    "latest": "2026-12-15",
+    "count": 5018,
     "history_complete": true
   }
 }

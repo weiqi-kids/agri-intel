@@ -1,0 +1,16 @@
+{
+  "total_raw": 334,
+  "dup_title": 150,
+  "no_date": 0,
+  "too_old": 132,
+  "gate1_fail": 6,
+  "gate2_fail": 13,
+  "passed": 33,
+  "gate2_samples": [
+    "Mosaic: A Brutal Downcycle Is Creating A Long-Term Buying Opportunity (NYSE:MOS) - Seeking Alpha",
+    "LAC or SQM: Which Lithium Pick Looks Better Heading Into 2027? - TradingView",
+    "CF Industries: Downgrading To Hold As Pricing Falters - Seeking Alpha",
+    "Weekly Recap: CF Industries faces antitrust suit and Barclays raises target to $140 - TradingView",
+    "Yara International ASA (IU20.MU) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
