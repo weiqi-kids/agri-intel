@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:30:48.033541Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-18-009",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Farm mood improves, but policy worries keep growing now",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "trade_policy",
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/tv-and-radio/farm-mood-improves-but-policy-worries-keep-growing-now"
+    },
+    {
+      "rank": 2,
+      "event_id": "corteva-2026-12-18-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Corteva and Micropep Expand Research Collaboration on Peptide-Based Crop Protection - Global Agriculture",
+      "companies": [
+        "corteva"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQnk0ZlBXZ1lvalk3MDRvdG1POWV5MGlYMkdULVhvWERoaUZrOFBJbXo1YVdZZDFpRFhRZ2FRaktXeEh0Rk5XekhldjE3cTU4Y0wxamc2aU96MEtKc0hCN3JUeEtvS2hnRDhQSjVia0JXTW9NUy1wRTVHZzVyTlI0UWlfbllVVTF1WTJtS2l1aVU3Q2pyeFEtQk42d3RNTHRaTnhNMnlST1g4VVBXOGxoaHNuNUdPV0txV1FMNUFnSG5nM1J0LUg1V2pRUkhnWWk1?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "fmc-2026-12-18-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "FMCC to CAD: FMC Corporation (Coinbase Tokenized Stock) Price in Canadian Dollar - Coingecko",
+      "companies": [
+        "fmc"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONS10ajR5ZWF4bkYwZHBtRktUWngxUzNSVVB1dzFfWUpkOUFqY3dETVhMR3dNOHl2M1kxNWxMWVNfUi1ZRTUzVjh2Xy02dVJXRHlVRVBLZ0dBbTBQOFI3a25xeWxyZzNndHBGTG5xcDdKQXJDbUJFMjNURmtjNVdkQzRBS3ZaZw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "adm-2026-12-18-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Archer-Daniels-Midland or Rollins: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine - TIKR.com",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPeTJZUnVZZm1zazRqeGV0STZNWW5aME1KcVVmVUp4ektDZmFwUWxicW0xMF9uTFhBTzR5ajE4dEk1U0o0RDl4XzhNYW51NDRxc29kd3htX3BQNWtrRll0VHdIZnlsSE1IT0UzaDZzT3VFZmVJX3o2Y2VEWlpTYnZkUHJJc0ptYU5WdWVsR1lDTTBGOWttOG1DR2oyUHU0dUg2R0RTS3cwem5GNnh4Q09CMC1QYkhBOU51eGp6eXNhZW0ybXRfX3IzUmRwZzI1U1plUHNxOXpEWmNOaWdjcU9hcGxpX1dzQ0tVNmo1YUZwZlFoMHAxTWdVM05qMGtBV0lsOFZlRkRLOA?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "bunge-2026-12-18-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Bunge Global SA (BG) Stock Price and Data - Business Insider",
+      "companies": [
+        "bunge"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02QlEtVmdTSlhCRnlvUTJkWnpIOVRfNDNpT085SXdnTm40QWlFYlpJaDNvc1UtVzJra0Rua3BlQ29kVkRkNHNQVmtiUE82TFBjTmNNckNZWXh5R0pnNmdMMkxKbTIwUQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 15,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "trade_policy": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 16,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 14,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "bunge",
+        "count": 2
+      },
+      {
+        "id": "corteva",
+        "count": 1
+      },
+      {
+        "id": "fmc",
+        "count": 1
+      },
+      {
+        "id": "adm",
+        "count": 1
+      },
+      {
+        "id": "cnhi",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 15
+      },
+      {
+        "id": "trade_policy",
+        "count": 1
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 371,
+    "dup_title": 189,
+    "too_old": 136,
+    "gate1_blocked": 6,
+    "gate2_blocked": 15,
+    "passed": 25,
+    "pass_rate": "13.7%",
+    "gate2_block_rate": "8.2%",
+    "gate2_samples": [
+      "Mosaic: A Brutal Downcycle Is Creating A Long-Term Buying Opportunity (NYSE:MOS) - Seeking Alpha",
+      "LAC or SQM: Which Lithium Pick Looks Better Heading Into 2027? - TradingView",
+      "Weekly Recap: CF Industries faces antitrust suit and Barclays raises target to $140 - TradingView",
+      "CF Industries: Downgrading To Hold As Pricing Falters - Seeking Alpha",
+      "FMC DEADLINE: SueWallSt Reminds FMC Corporation Investors of Upcoming Securities Class Action Deadli"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 16 則事件，焦點為Bunge、Corteva、FMC相關動態：「Farm mood improves, but policy worries keep growing now」。主要關注主題為農業產業通用、貿易政策、法說會，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Farm mood improves, but policy worries keep growing now（貿易政策、法說會、農業產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Corteva and Micropep Expand Research Collaboration on Peptide-Based Crop Prot...（農業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

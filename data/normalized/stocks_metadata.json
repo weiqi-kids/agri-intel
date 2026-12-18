@@ -19,8 +19,8 @@
   },
   "kpluss": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-17",
-    "count": 6891,
+    "latest": "2026-12-18",
+    "count": 6892,
     "history_complete": true
   },
   "sqm": {
@@ -43,8 +43,8 @@
   },
   "yara": {
     "earliest": "2004-03-24",
-    "latest": "2026-12-17",
-    "count": 5735,
+    "latest": "2026-12-18",
+    "count": 5736,
     "history_complete": true
   },
   "oci": {
@@ -55,8 +55,8 @@
   },
   "taifer": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6704,
+    "latest": "2026-12-18",
+    "count": 6705,
     "history_complete": true
   },
   "corteva": {
@@ -97,8 +97,8 @@
   },
   "kubota": {
     "earliest": "2000-01-04",
-    "latest": "2026-12-17",
-    "count": 6724,
+    "latest": "2026-12-18",
+    "count": 6725,
     "history_complete": true
   },
   "etf_moo": {
