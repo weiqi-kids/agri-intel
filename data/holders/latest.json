@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:30:47.435239+00:00",
+  "updated_at": "2026-12-19T13:42:30.804769+00:00",
   "companies": {
     "nutrien": {
       "name": "Nutrien",
@@ -10,61 +10,61 @@
           "holder": "Royal Bank of Canada",
           "shares": 32590670,
           "pct_held": 6.89,
-          "value": 2106498025
+          "value": 2147399226
         },
         {
           "holder": "Bank of Montreal /CAN/",
           "shares": 17954123,
           "pct_held": 3.8,
-          "value": 1160464778
+          "value": 1182997153
         },
         {
           "holder": "Wellington Management Group, LLP",
           "shares": 16792854,
           "pct_held": 3.55,
-          "value": 1085406154
+          "value": 1106481139
         },
         {
           "holder": "Vanguard Capital Management LLC",
           "shares": 14852575,
           "pct_held": 3.14,
-          "value": 959996216
+          "value": 978636157
         },
         {
           "holder": "First Eagle Investment Management, LLC",
           "shares": 10000968,
           "pct_held": 2.11,
-          "value": 646412588
+          "value": 658963775
         },
         {
           "holder": "Deutsche Bank AG",
           "shares": 9932066,
           "pct_held": 2.1,
-          "value": 641959107
+          "value": 654423822
         },
         {
           "holder": "FMR, LLC",
           "shares": 8594026,
           "pct_held": 1.82,
-          "value": 555474888
+          "value": 566260367
         },
         {
           "holder": "Mackenzie Financial Corporation",
           "shares": 8001716,
           "pct_held": 1.69,
-          "value": 517190930
+          "value": 527233062
         },
         {
           "holder": "TD Asset Management, Inc",
           "shares": 7031991,
           "pct_held": 1.49,
-          "value": 454512753
+          "value": 463337882
         },
         {
           "holder": "1832 Asset Management L.P.",
           "shares": 6739159,
           "pct_held": 1.42,
-          "value": 435585556
+          "value": 444043182
         }
       ]
     },
@@ -77,61 +77,61 @@
           "holder": "Blackrock Inc.",
           "shares": 25832662,
           "pct_held": 8.13,
-          "value": 532152847
+          "value": 553077289
         },
         {
           "holder": "Vanguard Capital Management LLC",
           "shares": 20838136,
           "pct_held": 6.55,
-          "value": 429265609
+          "value": 446144488
         },
         {
           "holder": "State Street Corporation",
           "shares": 19675138,
           "pct_held": 6.19,
-          "value": 405307850
+          "value": 421244701
         },
         {
           "holder": "AQR Capital Management, LLC",
           "shares": 19345195,
           "pct_held": 6.09,
-          "value": 398511024
+          "value": 414180621
         },
         {
           "holder": "Vanguard Portfolio Management LLC",
           "shares": 14768767,
           "pct_held": 4.65,
-          "value": 304236605
+          "value": 316199299
         },
         {
           "holder": "Dimensional Fund Advisors LP",
           "shares": 14246418,
           "pct_held": 4.48,
-          "value": 293476216
+          "value": 305015807
         },
         {
           "holder": "Lingotto Investment Management LLP",
           "shares": 13333365,
           "pct_held": 4.19,
-          "value": 274667324
+          "value": 285467342
         },
         {
           "holder": "Invesco Ltd.",
           "shares": 13275923,
           "pct_held": 4.18,
-          "value": 273484018
+          "value": 284237509
         },
         {
           "holder": "Geode Capital Management, LLC",
           "shares": 8532955,
           "pct_held": 2.68,
-          "value": 175778876
+          "value": 182690565
         },
         {
           "holder": "FMR, LLC",
           "shares": 8307073,
           "pct_held": 2.61,
-          "value": 171125706
+          "value": 177854431
         }
       ]
     },
@@ -144,61 +144,61 @@
           "holder": "Clal Insurance Enterprises Holdings Ltd",
           "shares": 30180964,
           "pct_held": 2.34,
-          "value": 136116154
+          "value": 135814338
         },
         {
           "holder": "NORGES BANK",
           "shares": 21297802,
           "pct_held": 1.65,
-          "value": 96053091
+          "value": 95840109
         },
         {
           "holder": "Vanguard Capital Management LLC",
           "shares": 21136122,
           "pct_held": 1.64,
-          "value": 95323915
+          "value": 95112549
         },
         {
           "holder": "Y.D. More Investments Ltd",
           "shares": 19008639,
           "pct_held": 1.47,
-          "value": 85728966
+          "value": 85538875
         },
         {
           "holder": "Altshuler Shaham Ltd",
           "shares": 16427952,
           "pct_held": 1.27,
-          "value": 74090067
+          "value": 73925784
         },
         {
           "holder": "Phoenix Financial Ltd.",
           "shares": 14671762,
           "pct_held": 1.14,
-          "value": 66169649
+          "value": 66022929
         },
         {
           "holder": "Morgan Stanley",
           "shares": 9416604,
           "pct_held": 0.73,
-          "value": 42468886
+          "value": 42374718
         },
         {
           "holder": "Goldman Sachs Group Inc",
           "shares": 7044470,
           "pct_held": 0.55,
-          "value": 31770561
+          "value": 31700115
         },
         {
           "holder": "Vanguard Fiduciary Trust Co",
           "shares": 6514139,
           "pct_held": 0.51,
-          "value": 29378768
+          "value": 29313625
         },
         {
           "holder": "Blackrock Inc.",
           "shares": 5829210,
           "pct_held": 0.45,
-          "value": 26289738
+          "value": 26231445
         }
       ]
     },
@@ -211,61 +211,61 @@
           "holder": "BAILLIE GIFFORD & CO",
           "shares": 4256769,
           "pct_held": 2.98,
-          "value": 206134035
+          "value": 205133692
         },
         {
           "holder": "Van Eck Associates Corporation",
           "shares": 3713124,
           "pct_held": 2.6,
-          "value": 179808026
+          "value": 178935440
         },
         {
           "holder": "Earnest Partners LLC",
           "shares": 2070574,
           "pct_held": 1.45,
-          "value": 100267544
+          "value": 99780958
         },
         {
           "holder": "Blackrock Inc.",
           "shares": 1829895,
           "pct_held": 1.28,
-          "value": 88612663
+          "value": 88182637
         },
         {
           "holder": "Grantham, Mayo, Van Otterloo & Co. LLC",
           "shares": 1392092,
           "pct_held": 0.97,
-          "value": 67412054
+          "value": 67084911
         },
         {
           "holder": "Robeco Institutional Asset Management B.V.",
           "shares": 1337746,
           "pct_held": 0.94,
-          "value": 64780349
+          "value": 64465977
         },
         {
           "holder": "Goldman Sachs Group Inc",
           "shares": 1139512,
           "pct_held": 0.8,
-          "value": 55180867
+          "value": 54913081
         },
         {
           "holder": "Renaissance Technologies, LLC",
           "shares": 1018403,
           "pct_held": 0.71,
-          "value": 49316164
+          "value": 49076839
         },
         {
           "holder": "Mirae Asset Global ETFs Holdings Ltd.",
           "shares": 970763,
           "pct_held": 0.68,
-          "value": 47009197
+          "value": 46781067
         },
         {
           "holder": "Morgan Stanley",
           "shares": 943163,
           "pct_held": 0.66,
-          "value": 45672667
+          "value": 45451023
         }
       ]
     },
@@ -278,61 +278,61 @@
           "holder": "Blackrock Inc.",
           "shares": 1126781,
           "pct_held": 8.43,
-          "value": 35155568
+          "value": 36102064
         },
         {
           "holder": "Dimensional Fund Advisors LP",
           "shares": 778872,
           "pct_held": 5.83,
-          "value": 24300806
+          "value": 24955059
         },
         {
           "holder": "American Century Companies Inc",
           "shares": 655724,
           "pct_held": 4.91,
-          "value": 20458589
+          "value": 21009397
         },
         {
           "holder": "Vanguard Capital Management LLC",
           "shares": 515443,
           "pct_held": 3.86,
-          "value": 16081821
+          "value": 16514794
         },
         {
           "holder": "First Eagle Investment Management, LLC",
           "shares": 361851,
           "pct_held": 2.71,
-          "value": 11289751
+          "value": 11593706
         },
         {
           "holder": "Gate City Capital Management, LLC",
           "shares": 328401,
           "pct_held": 2.46,
-          "value": 10246111
+          "value": 10521968
         },
         {
           "holder": "Shaw D.E. & Co., Inc.",
           "shares": 313426,
           "pct_held": 2.35,
-          "value": 9778891
+          "value": 10042169
         },
         {
           "holder": "Goehring & Rozencwajg Associates, LLC",
           "shares": 297084,
           "pct_held": 2.22,
-          "value": 9269021
+          "value": 9518571
         },
         {
           "holder": "Geode Capital Management, LLC",
           "shares": 281451,
           "pct_held": 2.11,
-          "value": 8781271
+          "value": 9017690
         },
         {
           "holder": "Vanguard Portfolio Management LLC",
           "shares": 247455,
           "pct_held": 1.85,
-          "value": 7720596
+          "value": 7928458
         }
       ]
     },
@@ -345,61 +345,61 @@
           "holder": "Blackrock Inc.",
           "shares": 12732060,
           "pct_held": 8.7,
-          "value": 1363221660
+          "value": 1387157898
         },
         {
           "holder": "Price (T.Rowe) Associates Inc",
           "shares": 10176759,
           "pct_held": 6.96,
-          "value": 1089625583
+          "value": 1108757861
         },
         {
           "holder": "Vanguard Capital Management LLC",
           "shares": 9909710,
           "pct_held": 6.77,
-          "value": 1061032646
+          "value": 1079662874
         },
         {
           "holder": "State Street Corporation",
           "shares": 8573998,
           "pct_held": 5.86,
-          "value": 918017963
+          "value": 934137055
         },
         {
           "holder": "Vanguard Portfolio Management LLC",
           "shares": 8254327,
           "pct_held": 5.64,
-          "value": 883790789
+          "value": 899308901
         },
         {
           "holder": "Geode Capital Management, LLC",
           "shares": 4296930,
           "pct_held": 2.94,
-          "value": 460072293
+          "value": 468150510
         },
         {
           "holder": "Capital World Investors",
           "shares": 3504456,
           "pct_held": 2.4,
-          "value": 375222102
+          "value": 381810470
         },
         {
           "holder": "FMR, LLC",
           "shares": 3272642,
           "pct_held": 2.24,
-          "value": 350401777
+          "value": 356554335
         },
         {
           "holder": "Allianz Asset Management GmbH",
           "shares": 3095168,
           "pct_held": 2.12,
-          "value": 331399636
+          "value": 337218544
         },
         {
           "holder": "Northern Trust Corporation",
           "shares": 3070986,
           "pct_held": 2.1,
-          "value": 328810470
+          "value": 334583915
         }
       ]
     },
@@ -412,7 +412,7 @@
           "holder": "Pacer Advisors, Inc.",
           "shares": 1314,
           "pct_held": 0.0,
-          "value": 512854
+          "value": 518504
         }
       ]
     },
@@ -425,61 +425,61 @@
           "holder": "FMR, LLC",
           "shares": 55686759,
           "pct_held": 8.34,
-          "value": 440482255
+          "value": 430458648
         },
         {
           "holder": "Blackrock Inc.",
           "shares": 52788123,
           "pct_held": 7.91,
-          "value": 417554044
+          "value": 408052191
         },
         {
           "holder": "Capital World Investors",
           "shares": 49460520,
           "pct_held": 7.41,
-          "value": 391232705
+          "value": 382329820
         },
         {
           "holder": "Vanguard Capital Management LLC",
           "shares": 43667857,
           "pct_held": 6.54,
-          "value": 345412742
+          "value": 337552535
         },
         {
           "holder": "State Street Corporation",
           "shares": 37539761,
           "pct_held": 5.63,
-          "value": 296939503
+          "value": 290182353
         },
         {
           "holder": "Vanguard Portfolio Management LLC",
           "shares": 29534901,
           "pct_held": 4.43,
-          "value": 233621062
+          "value": 228304785
         },
         {
           "holder": "Geode Capital Management, LLC",
           "shares": 20068752,
           "pct_held": 3.01,
-          "value": 158743825
+          "value": 155131453
         },
         {
           "holder": "Aristotle Capital Management, LLC",
           "shares": 16558949,
           "pct_held": 2.48,
-          "value": 130981284
+          "value": 128000676
         },
         {
           "holder": "Harris Associates L.P.",
           "shares": 12324189,
           "pct_held": 1.85,
-          "value": 97484333
+          "value": 95265981
         },
         {
           "holder": "Northern Trust Corporation",
           "shares": 11349699,
           "pct_held": 1.7,
-          "value": 89776117
+          "value": 87733173
         }
       ]
     },
@@ -492,61 +492,61 @@
           "holder": "Blackrock Inc.",
           "shares": 21408695,
           "pct_held": 13.76,
-          "value": 83707999
+          "value": 87133392
         },
         {
           "holder": "Vanguard Portfolio Management LLC",
           "shares": 7620702,
           "pct_held": 4.9,
-          "value": 29796945
+          "value": 31016258
         },
         {
           "holder": "State Street Corporation",
           "shares": 6489128,
           "pct_held": 4.17,
-          "value": 25372491
+          "value": 26410752
         },
         {
           "holder": "American Century Companies Inc",
           "shares": 6067801,
           "pct_held": 3.9,
-          "value": 23725102
+          "value": 24695951
         },
         {
           "holder": "Vanguard Capital Management LLC",
           "shares": 5639113,
           "pct_held": 3.63,
-          "value": 22048932
+          "value": 22951190
         },
         {
           "holder": "Shaw D.E. & Co., Inc.",
           "shares": 4813558,
           "pct_held": 3.09,
-          "value": 18821012
+          "value": 19591181
         },
         {
           "holder": "Flat Footed LLC",
           "shares": 3589930,
           "pct_held": 2.31,
-          "value": 14036626
+          "value": 14611015
         },
         {
           "holder": "Two Sigma Investments, LP",
           "shares": 3336940,
           "pct_held": 2.15,
-          "value": 13047435
+          "value": 13581346
         },
         {
           "holder": "Geode Capital Management, LLC",
           "shares": 3196639,
           "pct_held": 2.05,
-          "value": 12498858
+          "value": 13010321
         },
         {
           "holder": "Morgan Stanley",
           "shares": 2960696,
           "pct_held": 1.9,
-          "value": 11576321
+          "value": 12050033
         }
       ]
     },
@@ -559,61 +559,61 @@
           "holder": "Blackrock Inc.",
           "shares": 18181498,
           "pct_held": 6.74,
-          "value": 11217984266
+          "value": 11322163894
         },
         {
           "holder": "Vanguard Capital Management LLC",
           "shares": 16596393,
           "pct_held": 6.16,
-          "value": 10239974481
+          "value": 10335071488
         },
         {
           "holder": "Capital World Investors",
           "shares": 11471123,
           "pct_held": 4.25,
-          "value": 7077682891
+          "value": 7143412201
         },
         {
           "holder": "State Street Corporation",
           "shares": 10873847,
           "pct_held": 4.03,
-          "value": 6709163599
+          "value": 6771470529
         },
         {
           "holder": "FMR, LLC",
           "shares": 9258009,
           "pct_held": 3.43,
-          "value": 5712191553
+          "value": 5765239763
         },
         {
           "holder": "JPMORGAN CHASE & CO",
           "shares": 7914654,
           "pct_held": 2.94,
-          "value": 4883341518
+          "value": 4928692330
         },
         {
           "holder": "Capital International Investors",
           "shares": 7664155,
           "pct_held": 2.84,
-          "value": 4728783635
+          "value": 4772699093
         },
         {
           "holder": "Price (T.Rowe) Associates Inc",
           "shares": 6254908,
           "pct_held": 2.32,
-          "value": 3859278236
+          "value": 3895118736
         },
         {
           "holder": "Geode Capital Management, LLC",
           "shares": 5783536,
           "pct_held": 2.15,
-          "value": 3568441712
+          "value": 3601581260
         },
         {
           "holder": "Morgan Stanley",
           "shares": 5173969,
           "pct_held": 1.92,
-          "value": 3192338873
+          "value": 3221985614
         }
       ]
     },
@@ -626,61 +626,61 @@
           "holder": "Blackrock Inc.",
           "shares": 5776030,
           "pct_held": 8.38,
-          "value": 547365479
+          "value": 551379818
         },
         {
           "holder": "Price (T.Rowe) Associates Inc",
           "shares": 5501343,
           "pct_held": 7.98,
-          "value": 521334766
+          "value": 525158197
         },
         {
           "holder": "Dimensional Fund Advisors LP",
           "shares": 3722188,
           "pct_held": 5.4,
-          "value": 352733143
+          "value": 355320063
         },
         {
           "holder": "Invesco Ltd.",
           "shares": 3384707,
           "pct_held": 4.91,
-          "value": 320751756
+          "value": 323104127
         },
         {
           "holder": "Massachusetts Financial Services Co.",
           "shares": 2961421,
           "pct_held": 4.29,
-          "value": 280639059
+          "value": 282697245
         },
         {
           "holder": "Vanguard Portfolio Management LLC",
           "shares": 2810748,
           "pct_held": 4.08,
-          "value": 266360532
+          "value": 268314001
         },
         {
           "holder": "Vanguard Capital Management LLC",
           "shares": 2656078,
           "pct_held": 3.85,
-          "value": 251703230
+          "value": 253549203
         },
         {
           "holder": "Capital World Investors",
           "shares": 2311895,
           "pct_held": 3.35,
-          "value": 219086728
+          "value": 220693494
         },
         {
           "holder": "Davis Selected Advisers",
           "shares": 2102526,
           "pct_held": 3.05,
-          "value": 199245875
+          "value": 200707130
         },
         {
           "holder": "Mackenzie Financial Corporation",
           "shares": 2061657,
           "pct_held": 2.99,
-          "value": 195372924
+          "value": 196805775
         }
       ]
     },
@@ -693,61 +693,61 @@
           "holder": "State Farm Mutual Automobile Insurance Co",
           "shares": 46796552,
           "pct_held": 9.83,
-          "value": 2882901564
+          "value": 2878455834
         },
         {
           "holder": "Blackrock Inc.",
           "shares": 45617457,
           "pct_held": 9.59,
-          "value": 2810263417
+          "value": 2805929703
         },
         {
           "holder": "State Street Corporation",
           "shares": 31603853,
           "pct_held": 6.64,
-          "value": 1946955349
+          "value": 1943952944
         },
         {
           "holder": "Vanguard Capital Management LLC",
           "shares": 31547508,
           "pct_held": 6.63,
-          "value": 1943484215
+          "value": 1940487164
         },
         {
           "holder": "Vanguard Portfolio Management LLC",
           "shares": 27189272,
           "pct_held": 5.71,
-          "value": 1674995089
+          "value": 1672412075
         },
         {
           "holder": "Charles Schwab Investment Management, Inc.",
           "shares": 17634994,
           "pct_held": 3.71,
-          "value": 1086403797
+          "value": 1084728451
         },
         {
           "holder": "Wellington Management Group, LLP",
           "shares": 14319257,
           "pct_held": 3.01,
-          "value": 882137820
+          "value": 880777474
         },
         {
           "holder": "Geode Capital Management, LLC",
           "shares": 13628050,
           "pct_held": 2.86,
-          "value": 839556014
+          "value": 838261332
         },
         {
           "holder": "Northern Trust Corporation",
           "shares": 11716934,
           "pct_held": 2.46,
-          "value": 721821713
+          "value": 720708590
         },
         {
           "holder": "Morgan Stanley",
           "shares": 6860968,
           "pct_held": 1.44,
-          "value": 422669930
+          "value": 422018130
         }
       ]
     },
@@ -760,61 +760,61 @@
           "holder": "Glencore Plc",
           "shares": 32806103,
           "pct_held": 17.07,
-          "value": 2896122732
+          "value": 2855115104
         },
         {
           "holder": "Canada Pension Plan Investment Board",
           "shares": 26247358,
           "pct_held": 13.66,
-          "value": 2317116732
+          "value": 2284307534
         },
         {
           "holder": "Capital World Investors",
           "shares": 18931782,
           "pct_held": 9.85,
-          "value": 1671297691
+          "value": 1647632964
         },
         {
           "holder": "Blackrock Inc.",
           "shares": 15701928,
           "pct_held": 8.17,
-          "value": 1386166184
+          "value": 1366538774
         },
         {
           "holder": "Vanguard Capital Management LLC",
           "shares": 10172594,
           "pct_held": 5.29,
-          "value": 898036585
+          "value": 885320843
         },
         {
           "holder": "State Street Corporation",
           "shares": 7618847,
           "pct_held": 3.97,
-          "value": 672591803
+          "value": 663068245
         },
         {
           "holder": "Vanguard Portfolio Management LLC",
           "shares": 6955723,
           "pct_held": 3.62,
-          "value": 614051217
+          "value": 605356564
         },
         {
           "holder": "Geode Capital Management, LLC",
           "shares": 4090868,
           "pct_held": 2.13,
-          "value": 361141822
+          "value": 356028237
         },
         {
           "holder": "FIL LTD",
           "shares": 3909625,
           "pct_held": 2.03,
-          "value": 345141690
+          "value": 340254658
         },
         {
           "holder": "Invesco Ltd.",
           "shares": 2937031,
           "pct_held": 1.53,
-          "value": 259281093
+          "value": 255609804
         }
       ]
     },

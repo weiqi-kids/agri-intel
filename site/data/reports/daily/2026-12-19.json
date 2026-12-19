@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:42:31.268445Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-19-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Saskatchewan potash producers named in U.S. anti-trust lawsuit - CTV News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdWdPQzFjSElrTXRFUDNIMkw2dmtZVldMd1RmNTZtUHpHQktZbVZvU2RmMEtXNHRjMld6OHZ5amt0Ynd1OVBSNnhkaEhrS3hnMTdscmMta0k0aWdmMU5zdlZfNzFhYzJoUE1mT1hqVXVHbXFydUxNaHhObnc2WHJfUUViSndVRWZuZlFhQmdMZHdkSmlSSC1YUDBYSjUzdWgwbkNOTk5nbXdtcXhlaUE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "adm-2026-12-19-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Archer-Daniels-Midland or General Mills: The One Dividend Stock I’d Hold for the Next 20 Years - TIKR.com",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXhzMzBvcXBTZUt0b0lEcXpISHFQYWhaMzF6czFkR3JYbDNNVHg2eU81bWhEeUdaS1lobzZSZGV3RWdsaXprMWl6OTZTc1pkWnNlTm9obnBLY1JROVY4dmY3RE9QSUNCVUVSMmlCeDNzY0xlcy1uNUxfZHhDRWNnQURnUkdUN1Z1RUJYTzlWTURvSFd6NUhKcElxdTd6eExSU2JzaUhma2FLdWxHRWdCS2ZzUk5wU2VDQVE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-19-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "This Week in Agribusiness, Dec. 19, 2026",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/week-agribusiness/this-week-in-agribusiness-dec-19-2026"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "adm",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 372,
+    "dup_title": 191,
+    "too_old": 143,
+    "gate1_blocked": 9,
+    "gate2_blocked": 15,
+    "passed": 14,
+    "pass_rate": "7.7%",
+    "gate2_block_rate": "8.3%",
+    "gate2_samples": [
+      "Mosaic: A Brutal Downcycle Is Creating A Long-Term Buying Opportunity (NYSE:MOS) - Seeking Alpha",
+      "LAC or SQM: Which Lithium Pick Looks Better Heading Into 2027? - TradingView",
+      "Weekly Recap: CF Industries faces antitrust suit and Barclays raises target to $140 - TradingView",
+      "CF Industries: Downgrading To Hold As Pricing Falters - Seeking Alpha",
+      "FMC DEADLINE: SueWallSt Reminds FMC Corporation Investors of Upcoming Securities Class Action Deadli"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為ADM相關動態：「Saskatchewan potash producers named in U.S. anti-trust la...」。主要關注主題為農業產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Saskatchewan potash producers named in U.S. anti-trust lawsuit - CTV News（農業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Archer-Daniels-Midland or General Mills: The One Dividend Stock I’d Hold for ...（農業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
