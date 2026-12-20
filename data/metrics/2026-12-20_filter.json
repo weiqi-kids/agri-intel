@@ -1,0 +1,16 @@
+{
+  "total_raw": 273,
+  "dup_title": 139,
+  "no_date": 0,
+  "too_old": 116,
+  "gate1_fail": 9,
+  "gate2_fail": 6,
+  "passed": 3,
+  "gate2_samples": [
+    "The Mosaic Company(NYSE: MOS) added to Russell Small Cap Comp Value Index - www.marketscreener.com",
+    "Mosaic: A Brutal Downcycle Is Creating A Long-Term Buying Opportunity (NYSE:MOS) - Seeking Alpha",
+    "Archer Daniels Midland (ADM) Ascends But Remains Behind Market: Some Facts to Note - Yahoo Finance",
+    "Archer-Daniels-Midland Company (0JQQ.IL) Seasonal returns chart - Yahoo Finance UK",
+    "Archer-Daniels-Midland Company (0JQQ.IL) company profile and facts - Yahoo Finance Australia"
+  ]
+}

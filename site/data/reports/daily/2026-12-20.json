@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:56:14.064296Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "adm-2026-12-20-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Archer-Daniels-Midland or Bright Horizon Energy: Only One Gets My Dividend Dollars for the Next 20 Years - TIKR.com",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSTc5OTgzQmdOalpWUFNuTTYxZ3VXOEtoYkUyNGpQNExoTU5aWG83aUJCTWZRamJDWkRYdzFDNVAyR1ktOVc4aDZFR00xZGdkXzk5WnU4U2p2NDlqdGsxSjZXVll6TVhaVnF6b0x3c3JtTE9zNkRwcFMtbUpaOWowNXdXOWl5Tk42YW1kUUl5ak1BMjU3RlNfQTg0RFRjY3VJNkhoUkZOUGI1RlRad2pKOXZ3UWdyWGZSeDdJM2pOZjc5c05HWjdtODY1aE1SbS1oeHY5RmppSHJiTmpIRG1MNEVoa1VJMndUODhUUGNOWnRNNmRzeWJpTEdEMUIyUFV5ODJxSHBEQzBLQQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "adm",
+        "count": 1
+      }
+    ],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 273,
+    "dup_title": 139,
+    "too_old": 116,
+    "gate1_blocked": 9,
+    "gate2_blocked": 6,
+    "passed": 3,
+    "pass_rate": "2.2%",
+    "gate2_block_rate": "4.5%",
+    "gate2_samples": [
+      "The Mosaic Company(NYSE: MOS) added to Russell Small Cap Comp Value Index - www.marketscreener.com",
+      "Mosaic: A Brutal Downcycle Is Creating A Long-Term Buying Opportunity (NYSE:MOS) - Seeking Alpha",
+      "Archer Daniels Midland (ADM) Ascends But Remains Behind Market: Some Facts to Note - Yahoo Finance",
+      "Archer-Daniels-Midland Company (0JQQ.IL) Seasonal returns chart - Yahoo Finance UK",
+      "Archer-Daniels-Midland Company (0JQQ.IL) company profile and facts - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為ADM相關動態：「Archer-Daniels-Midland or Bright Horizon Energy: Only One...」。市場情緒中性，暫無明顯方向。",
+    "signals": [
+      {
+        "text": "Archer-Daniels-Midland or Bright Horizon Energy: Only One Gets My Dividend Do...",
+        "level": "green"
+      },
+      {
+        "text": "ADM為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
