@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T17:23:02.676097Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-21-014",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Beef-on-dairy calves bring financial energy to farms",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/livestock-and-dairy/beef-on-dairy-calves-bring-financial-energy-to-farms"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-21-016",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "What the end of 2026 fuel relief means for Nebraska farmers",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.farmprogress.com/farm-policy/what-the-end-of-2026-fuel-relief-means-for-nebraska-farmers"
+    },
+    {
+      "rank": 3,
+      "event_id": "mosaic-2026-12-21-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "The Mosaic Company(NYSE: MOS) added to S&P 600 - marketscreener.com",
+      "companies": [
+        "mosaic"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZk5XcnB2eWJ0Z0g4RHJkTXFHd3JBREVNaUdZRTVWYnI0SEZwelVMaVZiRG9GejlmakVoNmdQOWtsX1JnQS1TLWFyNnVsWmc3dW5mUEljREVsMVNKZkFNaXNJVW4xSm5saG54S1VrVmJBY2ktT1FvZE1tZlV4OHNTOVgwejcybUx2a1l0aXQwd1hUWlRSaTctZWxuVllGdw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "mosaic-2026-12-21-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Mosaic Announces Quarterly Dividend of $0.22 Per Share - Global Agriculture",
+      "companies": [
+        "mosaic"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWZKQTVveS0wZjJtRTJRaTY2dklBalRpUGdyS0F1UUxVRjYxaERHaV9VRHFLY2J3MW8zZDdHOTJiQm1mc0xRWi00N2JRdGZWdFMxUlZXT1NsdlBpc3ZVeVpvU1diWE5ScC1hWjNzeHBrV19SczMtZno3OUktX1hYdnFsc2hlZ25ucjhJejg0bl82d3Zrbi05SmY1NDNrcXQxRGxLamF6c2hzZw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "fmc-2026-12-21-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "FMC Corporation (FMC) Completes Sale of India Business; Proceeds to Reduce Debt - TradingView",
+      "companies": [
+        "fmc"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVFl4eWItSlI2b0NwQzFYVlk2RkdLZE1oRHM3ZDMyQ2MzU2VFRVVUalZ2MEtDbmV5RVNIZXdtZlNMOU5vRzNEMFAzRTFOcU50cHl6ZHBJMnBCR2Y0d0tHcW9qcTVOU3QxdUYwZ3YzRjJiN2pGZVNOdVVXS2M2MFVPUzMtZlBzWVZaX3otTkdNcDNkQ3NuRzl4bU9pVjNNbDRjdEotRnRKcGZRVHVseW12bDFjV3lveHFiZVMxRFE4OVpieTlVX3pvTkg4ajlGWDIyNkcySw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 14,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.04,
+      "sentiment_7d_avg": null
+    },
+    "crop_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 17,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 13,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "fmc",
+        "count": 4
+      },
+      {
+        "id": "mosaic",
+        "count": 2
+      },
+      {
+        "id": "kubota",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 14
+      },
+      {
+        "id": "crop_price",
+        "count": 1
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 375,
+    "dup_title": 191,
+    "too_old": 140,
+    "gate1_blocked": 7,
+    "gate2_blocked": 11,
+    "passed": 26,
+    "pass_rate": "14.1%",
+    "gate2_block_rate": "6.0%",
+    "gate2_samples": [
+      "The Mosaic Company (02M.DE) balance sheet - Yahoo Finance UK",
+      "Mosaic: A Brutal Downcycle Is Creating A Long-Term Buying Opportunity (NYSE:MOS) - Seeking Alpha",
+      "The Mosaic Company(NYSE: MOS) added to Russell Small Cap Comp Value Index - www.marketscreener.com",
+      "LAC or SQM: Which Lithium Pick Looks Better Heading Into 2027? - TradingView",
+      "FMC Corporation(NYSE: FMC) dropped from S&P 600 - www.marketscreener.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 17 則事件，焦點為FMC、Mosaic、Kubota相關動態：「Beef-on-dairy calves bring financial energy to farms」。主要關注主題為農業產業通用、農作物價格、法說會，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Beef-on-dairy calves bring financial energy to farms（法說會、農業產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "What the end of 2026 fuel relief means for Nebraska farmers（農業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "農作物價格話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

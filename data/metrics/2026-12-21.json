@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-21",
+  "total_events": 17,
+  "by_company": {
+    "mosaic": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "fmc": {
+      "count": 4,
+      "sentiment_avg": 0.0
+    },
+    "kubota": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 14,
+      "sentiment_avg": 0.04
+    },
+    "crop_price": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "earnings": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

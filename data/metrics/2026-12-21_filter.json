@@ -1,0 +1,16 @@
+{
+  "total_raw": 375,
+  "dup_title": 191,
+  "no_date": 0,
+  "too_old": 140,
+  "gate1_fail": 7,
+  "gate2_fail": 11,
+  "passed": 26,
+  "gate2_samples": [
+    "The Mosaic Company (02M.DE) balance sheet - Yahoo Finance UK",
+    "Mosaic: A Brutal Downcycle Is Creating A Long-Term Buying Opportunity (NYSE:MOS) - Seeking Alpha",
+    "The Mosaic Company(NYSE: MOS) added to Russell Small Cap Comp Value Index - www.marketscreener.com",
+    "LAC or SQM: Which Lithium Pick Looks Better Heading Into 2027? - TradingView",
+    "FMC Corporation(NYSE: FMC) dropped from S&P 600 - www.marketscreener.com"
+  ]
+}
