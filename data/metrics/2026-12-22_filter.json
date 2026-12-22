@@ -1,0 +1,16 @@
+{
+  "total_raw": 333,
+  "dup_title": 156,
+  "no_date": 0,
+  "too_old": 131,
+  "gate1_fail": 6,
+  "gate2_fail": 11,
+  "passed": 29,
+  "gate2_samples": [
+    "The Mosaic Company (02M.DE) balance sheet - Yahoo Finance UK",
+    "The Mosaic Company(NYSE: MOS) added to Russell Small Cap Comp Value Index - www.marketscreener.com",
+    "CF Industries Holdings, Inc. Market Cap – NYSE:CF - TradingView",
+    "FMC: FMC Corporation filed SEC Form 8-K: Entry into a Material... - Quantisnow",
+    "FMC DEADLINE: SueWallSt Reminds FMC Corporation Investors of Upcoming Securities Class Action Deadli"
+  ]
+}

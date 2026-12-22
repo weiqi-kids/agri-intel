@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:24:42.846062Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "fmc-2026-12-22-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "FMC Suspends Dividend, Pulls Cash Flow Guidance - iGrow News",
+      "companies": [
+        "fmc"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YV0NpbTZYYng2ZUxNakxveVNXdTZmeVBXMTdQdHA3N2d1TkxEYjcyODhBTW5IQ0ZuZ1h4XzJVNFhJdnItV3RyY0x6ZERUSC1wSFNvZm5WRzJGcUxTLVd2R3ZUcEhkcU5aQVRLZkVEcGxmc1BuQ3BUMldwUFZPUQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "fmc-2026-12-22-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "FMC shares fall as co suspends dividend to save ~$50M/year, pulls FY26 free cash flow guidance - Seeking Alpha",
+      "companies": [
+        "fmc"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN1dYN2ZPNlBSV3NXQThwNGJfTHF4MnBTSEd2WkNLQ1JROXRFMm5lUkt1cGF5NUpYZWZ2M0lac1JPZUIxeUJyQjFBdGF3NkVpTllGVko5U1ZQUTFIbnJ0RG43YlV5TW1jYXZ0cndrNWJvY29RNmhkLUMzN2VFNFMzWDRJZ21wOTl0VzBDZ1JLQ29mbjRkb0FOcFRUQzRyZHZDa3l1Ujg3NHNQM0pnT2xEQkpkYXBOVnY4ellybkRVbTRKdDEwYkNv?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-22-012",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Precision conservation: Turn marginal acres into profit, habitat",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/conservation-and-sustainability/precision-conservation-turn-marginal-acres-into-profit-habitat"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-22-015",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "What cattle producers want for Christmas",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/cattle-news/what-cattle-producers-want-for-christmas"
+    },
+    {
+      "rank": 5,
+      "event_id": "cf_industries-2026-12-22-001",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Is CF Industries Stock Outperforming the S&P 500? - Yahoo Finance",
+      "companies": [
+        "cf_industries"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVTh2Q1ZDUmN2dVNteHZod3FrYlpmZ3Mtd2tNTWlXUVZtdF9fV196WGkxdVVZWTk4U0xLYi1PdUladS1lQkE1NnJabFBHOHB4ZG9pa0tmdTRwdzczUnJpWjZhdlRGNmJpdUhOTWpKRnJrZG5CX1ZZeTVJblpSZk1Zb2lVTkZoeW1KZUlMOGItd29lRDdzSlpwUHJ2alhuVXE5a0E?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 17,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.18,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 19,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 16,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "fmc",
+        "count": 6
+      },
+      {
+        "id": "cf_industries",
+        "count": 2
+      },
+      {
+        "id": "bunge",
+        "count": 1
+      },
+      {
+        "id": "nutrien",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 17
+      },
+      {
+        "id": "earnings",
+        "count": 4
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 333,
+    "dup_title": 156,
+    "too_old": 131,
+    "gate1_blocked": 6,
+    "gate2_blocked": 11,
+    "passed": 29,
+    "pass_rate": "16.4%",
+    "gate2_block_rate": "6.2%",
+    "gate2_samples": [
+      "The Mosaic Company (02M.DE) balance sheet - Yahoo Finance UK",
+      "The Mosaic Company(NYSE: MOS) added to Russell Small Cap Comp Value Index - www.marketscreener.com",
+      "CF Industries Holdings, Inc. Market Cap – NYSE:CF - TradingView",
+      "FMC: FMC Corporation filed SEC Form 8-K: Entry into a Material... - Quantisnow",
+      "FMC DEADLINE: SueWallSt Reminds FMC Corporation Investors of Upcoming Securities Class Action Deadli"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 19 則事件，焦點為FMC、CF、Bunge相關動態：「FMC Suspends Dividend, Pulls Cash Flow Guidance - iGrow News」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "FMC Suspends Dividend, Pulls Cash Flow Guidance - iGrow News（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "FMC shares fall as co suspends dividend to save ~$50M/year, pulls FY26 free c...（法說會、農業產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
