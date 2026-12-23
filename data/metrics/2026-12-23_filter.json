@@ -1,0 +1,16 @@
+{
+  "total_raw": 373,
+  "dup_title": 182,
+  "no_date": 0,
+  "too_old": 137,
+  "gate1_fail": 4,
+  "gate2_fail": 16,
+  "passed": 34,
+  "gate2_samples": [
+    "The Mosaic Company (02M.DE) balance sheet - Yahoo Finance UK",
+    "The Mosaic Company(NYSE: MOS) added to Russell Small Cap Comp Value Index - www.marketscreener.com",
+    "CF Industries Holdings, Inc. Market Cap – NYSE:CF - TradingView",
+    "OCI NV Market Cap – BIVA:OCI/N - TradingView",
+    "FMC Deadline Alert: Levi & Korsinsky Reminds FMC Corporation (FMC) Investors of Securities Class Act"
+  ]
+}

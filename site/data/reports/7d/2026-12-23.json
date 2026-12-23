@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-23",
+  "date_range": {
+    "start": "2026-12-17",
+    "end": "2026-12-23"
+  },
+  "generated_at": "2026-12-23T15:20:45.059868Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "cf_industries-2026-12-17-002",
+      "date": "2026-12-17",
+      "title": "CF Industries (CF) Stock Could Still Be Below Fair Value On Earnings - Yahoo Finance",
+      "importance_score": 0.75
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 79,
+      "last_week": 23,
+      "week_over_week_change": "+243%",
+      "sentiment_this_week": 0.06
+    },
+    "earnings": {
+      "this_week": 11,
+      "last_week": 2,
+      "week_over_week_change": "+450%",
+      "sentiment_this_week": 0.04
+    },
+    "trade_policy": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "crop_price": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "natural_gas_feedstock": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "nutrien": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "cf_industries": {
+      "event_count": 7,
+      "sentiment_avg": 0.14,
+      "rank": 2
+    },
+    "adm": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "bunge": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "corteva": {
+      "event_count": 1,
+      "sentiment_avg": 0.5,
+      "rank": 7
+    },
+    "fmc": {
+      "event_count": 13,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "cnhi": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "mosaic": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "kubota": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "yara": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "taifer": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 139,
+        "last": 147,
+        "change_pct": -5.4
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-17",
+      "event_count": 21,
+      "sentiment_avg": 0.1
+    },
+    {
+      "date": "2026-12-18",
+      "event_count": 29,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-19",
+      "event_count": 7,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-20",
+      "event_count": 6,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-21",
+      "event_count": 27,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-22",
+      "event_count": 30,
+      "sentiment_avg": 0.1
+    },
+    {
+      "date": "2026-12-23",
+      "event_count": 19,
+      "sentiment_avg": 0.08
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-17 ~ 2026-12-23）共 139 則事件，重點為「CF Industries (CF) Stock Could Still Be Below F...」。Corteva表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "Nutrien Ltd",
+        "reason": "本週出現 4 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "CF",
+        "reason": "本週出現 7 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "ADM",
+        "reason": "本週出現 4 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

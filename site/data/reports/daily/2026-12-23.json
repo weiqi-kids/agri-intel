@@ -1,0 +1,234 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T15:20:44.960121Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "cf_industries-2026-12-23-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Fertilizer maker CF faces dimmer outlook after Iran war windfall - Reuters",
+      "companies": [
+        "cf_industries"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSm10LS1hVjVUV2N3QmZTRklfU2FDZ2tRb3JBWGpSREtTN3d2TWJORlk3T3V2MnBVQzNhVUZBY2luaE1wMUhkenlzWDhxbFpRUHBONzAtWm1PUVhncnduSGZnTHZlVElpdWJrdmlIaWo2ZFpCNHNCM2FQeTlNbWk1ekZDMDlrNGdCdXhDYjlOTnQxMjBHbERnRUp4WXdTQ193LUt6QnFzRHJiTWJ0eE95V01NY2hmQQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "cf_industries-2026-12-23-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "CF Industries’ fertilizer earnings may ease in 2027 as production recovers - News and Statistics - IndexBox",
+      "companies": [
+        "cf_industries"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTVNCd0NpY2swUTVKcE5RcGxOZVh0WUY2amN1dmpLdXpLbkh0a1RMRWdJUDhoSkE5TXhhdGhMMTdZangzcGJCWWNiVTM0bFE3WjBRWlVCOVBFZm84b3B2Q0VSLWNWNGs1cmRmcFZscGRnc1EyQWgyOW5yMGNzNWVzcWJSbmNKQk0tVDdSdEJuR3E4ZjRvc2NqdnV3?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-23-011",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Bennett: Demand key to ’27 bull story in corn, soybeans",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-23-015",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "USA Rice Outlook Conference strikes optimistic tone",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://www.farmprogress.com/rice/usa-rice-outlook-conference-strikes-optimistic-tone"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-23-013",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "257.7 bushels per acre: How a farmer set a sorghum yield record",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.farmprogress.com/sorghum/257-7-bushels-per-acre-how-a-farmer-set-a-sorghum-yield-record"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 18,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.08,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.12,
+      "sentiment_7d_avg": null
+    },
+    "natural_gas_feedstock": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 19,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 17,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "cf_industries",
+        "count": 3
+      },
+      {
+        "id": "nutrien",
+        "count": 2
+      },
+      {
+        "id": "fmc",
+        "count": 2
+      },
+      {
+        "id": "yara",
+        "count": 1
+      },
+      {
+        "id": "taifer",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 18
+      },
+      {
+        "id": "earnings",
+        "count": 4
+      },
+      {
+        "id": "natural_gas_feedstock",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 373,
+    "dup_title": 182,
+    "too_old": 137,
+    "gate1_blocked": 4,
+    "gate2_blocked": 16,
+    "passed": 34,
+    "pass_rate": "17.8%",
+    "gate2_block_rate": "8.4%",
+    "gate2_samples": [
+      "The Mosaic Company (02M.DE) balance sheet - Yahoo Finance UK",
+      "The Mosaic Company(NYSE: MOS) added to Russell Small Cap Comp Value Index - www.marketscreener.com",
+      "CF Industries Holdings, Inc. Market Cap – NYSE:CF - TradingView",
+      "OCI NV Market Cap – BIVA:OCI/N - TradingView",
+      "FMC Deadline Alert: Levi & Korsinsky Reminds FMC Corporation (FMC) Investors of Securities Class Act"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 19 則事件，焦點為CF、Nutrien Ltd、FMC相關動態：「Fertilizer maker CF faces dimmer outlook after Iran war w...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Fertilizer maker CF faces dimmer outlook after Iran war windfall - Reuters（法說會、農業產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "CF Industries’ fertilizer earnings may ease in 2027 as production recovers - ...（法說會、農業產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
