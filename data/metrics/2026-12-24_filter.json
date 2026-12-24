@@ -1,0 +1,16 @@
+{
+  "total_raw": 374,
+  "dup_title": 189,
+  "no_date": 0,
+  "too_old": 140,
+  "gate1_fail": 4,
+  "gate2_fail": 16,
+  "passed": 25,
+  "gate2_samples": [
+    "The Mosaic Company(NYSE: MOS) added to S&P 1000 - marketscreener.com",
+    "The Mosaic Company (MOS) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+    "The Mosaic Company (02M.DE) balance sheet - Yahoo Finance UK",
+    "CF Industries Holdings, Inc. Market Cap – NYSE:CF - TradingView",
+    "OCI NV Market Cap – BIVA:OCI/N - TradingView"
+  ]
+}
