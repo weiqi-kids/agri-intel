@@ -1,0 +1,16 @@
+{
+  "total_raw": 372,
+  "dup_title": 204,
+  "no_date": 0,
+  "too_old": 137,
+  "gate1_fail": 5,
+  "gate2_fail": 15,
+  "passed": 11,
+  "gate2_samples": [
+    "The Mosaic Company(NYSE: MOS) added to S&P 1000 - marketscreener.com",
+    "The Mosaic Company (MOS) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+    "CF Industries Holdings, Inc. Market Cap – NYSE:CF - TradingView",
+    "OCI NV Market Cap – BIVA:OCI/N - TradingView",
+    "EFG Hermes concludes advisory on Orascom Construction’s combination with OCI - آراب فاينانس"
+  ]
+}

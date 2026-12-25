@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:19:38.269332Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "bunge-2026-12-25-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Bunge: Cheap Earnings, Expensive Working Capital (NYSE:BG) - Seeking Alpha",
+      "companies": [
+        "bunge"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTFVQM2ZjaF9ReEU3eHJDNjlfcDJ5VGZYRlVkak1uTmhnaUJVWjlyZGNYdUNLY09ZR0ZCbkE2cG5leVJfYjdhSHZaRXZreDFhX3ExUzllQUVMdlFqNEJYd3V4MmZTM0R3WXc0UGVRb2RhVk1tcmxJNG53YXV4MjZRYkFDbVEtM2lMY2k1OWV4YXQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "sqm-2026-12-25-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Sociedad Quimica y Minera S.A. (NYSE:SQM) Stock Rated \"Moderate Buy\" by Sell-Side Analysts - MarketBeat",
+      "companies": [
+        "sqm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNX1dCTElOSzV1b2ZZeWx6SEQ5cWU0NjVFSThvZnJfbzJ4YUxIVzBRLWV6V3J0Y0taWkR5bzVxRzNyVFZUd1VJSnh6dkhqRU14YkE0NXk1N2JMZjRvbGFpSnVPbjhfU2N5aDhWZl9IVDdreElFNWdSS0JsRDdubnZ6MFFNd256akNuNkRCVGFWOGI3ak9iQndVQVU5TVFUcnJBZF81d3lpcHI4N0xCYklDQnBHRjNkVzhVdVQzX2hpM2xqa0xYWlZYQVJuNUJEZFQ1SlJONHBUVk9KUkR4SFprRUNn?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "cf_industries-2026-12-25-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "About CF Industries Holdings (Stove Tokenized Stock) - Coinbase",
+      "companies": [
+        "cf_industries"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa2YxYzJ3VFppQVNNTEs3QWxvdVVaeHdXOFNQMlE1dy11elNacXJnX0hLMEgzNHAzdVg2dXlTMkxDNTdMMktEd25wT2JLUWZXeng3VXhHSUFUcFBtMXNkZE9aekV4U0JtLVFQSHl3cFU2N0syUk1mTk53OWNSQUw0ZXlTSmJxSlZL?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 3,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 3,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "sqm",
+        "count": 1
+      },
+      {
+        "id": "cf_industries",
+        "count": 1
+      },
+      {
+        "id": "bunge",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 2
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 372,
+    "dup_title": 204,
+    "too_old": 137,
+    "gate1_blocked": 5,
+    "gate2_blocked": 15,
+    "passed": 11,
+    "pass_rate": "6.5%",
+    "gate2_block_rate": "8.9%",
+    "gate2_samples": [
+      "The Mosaic Company(NYSE: MOS) added to S&P 1000 - marketscreener.com",
+      "The Mosaic Company (MOS) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+      "CF Industries Holdings, Inc. Market Cap – NYSE:CF - TradingView",
+      "OCI NV Market Cap – BIVA:OCI/N - TradingView",
+      "EFG Hermes concludes advisory on Orascom Construction’s combination with OCI - آراب فاينانس"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 3 則事件，焦點為SQM、CF、Bunge相關動態：「Bunge: Cheap Earnings, Expensive Working Capital (NYSE:BG...」。主要關注主題為農業產業通用、法說會，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Bunge: Cheap Earnings, Expensive Working Capital (NYSE:BG) - Seeking Alpha（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "Sociedad Quimica y Minera S.A. (NYSE:SQM) Stock Rated \"Moderate Buy\" by Sell-...（農業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
