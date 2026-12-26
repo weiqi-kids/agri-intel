@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:33:19.251079Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "mosaic-2026-12-26-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "How Is The Mosaic Company's Stock Performance Compared to Other Agricultural Input Stocks? - Barchart.com",
+      "companies": [
+        "mosaic"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRDE0cndLSmRjTnh1b3diemE0Sy13bU01X1hJWmJVVlk0S0g0Vkt6QUt0OGpZcFF1Q2JmMUo1SEJPT3M0VXdpNUIwcUN0V1pzd1NyUWhoS2dvNm9mUUMtdWJLel91ckhXdXFURS0ySEp5N0pGZ3hZbV9nMVlfc2ZkV05tdWhfLXhXZ0JJZzZyN1Vsdm8zajd2Vm9uR3BhSEd0MTFKOXZ1NjVyS0V6NEtta0JIanI1YjJuNlNOWEJpSXBrUVVRb3V3UHNLcXpFUQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "cf_industries-2026-12-26-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "CF Industries Holdings (Stove Tokenized Stock): Funding, Investors, Team and Key Events - CryptoRank",
+      "companies": [
+        "cf_industries"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfbDNWc0w2RlpGX2o2ZFpMZElhZ3liUWlud3pjSE9aZHpxZUNCZm93cUZja0VDVmxVb1g4VmVzcG1oY200ajI2Uk5qU1FzLUt5Qm1iYmptdUhvdkpWRlE2Y2xUMzlkQ3ZNNUVKcWRQcEowQnhWaUQteG5BM3Q?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "adm-2026-12-26-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Archer-Daniels-Midland (ADM) On China Tariff Relief And The Case For Undervaluation - Simply Wall St",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "trade_policy",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOY2RKSEpjYUpHMGlhV0pUdVZDLW5VbGpLeGtULThDYnkxdkF3OWtGaVZWVnY2MjRhOC1yQXNGTnJaN09iVzdqRHptSm9pakpqMGhtSmFGcU1OSHRsSXdqVDdEZUIwaktFTGVUaGtTMnFTX3dIbDYzSXpPWlZqajB5YjcxNDBMOUpyOHJpbkxiTzhJRzRNbWtnOVlieDlkRTEyM04yZTA4a1d2MHJyaE56dzNVdGJNekxnMm1jWE5xQTNQT2NSb3FMQ3pDeDNFRnZMY0JDeWtKWGduRDRSa2FTZFE3VWUxUQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-26-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "This Week in Agribusiness, December 26, 2026",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/week-agribusiness/this-week-in-agribusiness-december-26-2026"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "trade_policy": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "mosaic",
+        "count": 1
+      },
+      {
+        "id": "cf_industries",
+        "count": 1
+      },
+      {
+        "id": "adm",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 4
+      },
+      {
+        "id": "trade_policy",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 371,
+    "dup_title": 208,
+    "too_old": 137,
+    "gate1_blocked": 4,
+    "gate2_blocked": 15,
+    "passed": 7,
+    "pass_rate": "4.3%",
+    "gate2_block_rate": "9.2%",
+    "gate2_samples": [
+      "The Mosaic Company (MOS) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+      "The Mosaic Company(NYSE: MOS) added to S&P 1000 - marketscreener.com",
+      "CF Industries Holdings, Inc. Market Cap – NYSE:CF - TradingView",
+      "CF Industries Holdings, Inc. (C4F.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "OCI NV Market Cap – BIVA:OCI/N - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為Mosaic、CF、ADM相關動態：「How Is The Mosaic Company's Stock Performance Compared to...」。主要關注主題為農業產業通用、貿易政策，市場情緒中性。",
+    "signals": [
+      {
+        "text": "How Is The Mosaic Company's Stock Performance Compared to Other Agricultural ...（農業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "CF Industries Holdings (Stove Tokenized Stock): Funding, Investors, Team and ...（農業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

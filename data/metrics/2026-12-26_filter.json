@@ -1,0 +1,16 @@
+{
+  "total_raw": 371,
+  "dup_title": 208,
+  "no_date": 0,
+  "too_old": 137,
+  "gate1_fail": 4,
+  "gate2_fail": 15,
+  "passed": 7,
+  "gate2_samples": [
+    "The Mosaic Company (MOS) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+    "The Mosaic Company(NYSE: MOS) added to S&P 1000 - marketscreener.com",
+    "CF Industries Holdings, Inc. Market Cap – NYSE:CF - TradingView",
+    "CF Industries Holdings, Inc. (C4F.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "OCI NV Market Cap – BIVA:OCI/N - TradingView"
+  ]
+}
