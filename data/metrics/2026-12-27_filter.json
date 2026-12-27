@@ -1,0 +1,16 @@
+{
+  "total_raw": 331,
+  "dup_title": 182,
+  "no_date": 0,
+  "too_old": 126,
+  "gate1_fail": 3,
+  "gate2_fail": 12,
+  "passed": 8,
+  "gate2_samples": [
+    "CF Industries Holdings, Inc. Market Cap – NYSE:CF - TradingView",
+    "CF Industries Holdings, Inc. (C4F.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "OCI NV Market Cap – BIVA:OCI/N - TradingView",
+    "EFG Hermes concludes advisory on Orascom Construction’s combination with OCI - آراب فاينانس",
+    "CTVA INVESTOR ALERT: Corteva, Inc. Investors with - GlobeNewswire"
+  ]
+}
