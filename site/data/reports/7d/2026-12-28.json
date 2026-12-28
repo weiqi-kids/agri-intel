@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-28",
+  "date_range": {
+    "start": "2026-12-22",
+    "end": "2026-12-28"
+  },
+  "generated_at": "2026-12-28T18:18:33.167799Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "fmc-2026-12-22-004",
+      "date": "2026-12-22",
+      "title": "FMC Suspends Dividend, Pulls Cash Flow Guidance - iGrow News",
+      "importance_score": 0.75
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 72,
+      "last_week": 58,
+      "week_over_week_change": "+24%",
+      "sentiment_this_week": 0.05
+    },
+    "earnings": {
+      "this_week": 15,
+      "last_week": 5,
+      "week_over_week_change": "+200%",
+      "sentiment_this_week": 0.03
+    },
+    "natural_gas_feedstock": {
+      "this_week": 3,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "fertilizer_price": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "trade_policy": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "crop_price": {
+      "this_week": 1,
+      "last_week": 2,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "cf_industries": {
+      "event_count": 8,
+      "sentiment_avg": 0.12,
+      "rank": 2
+    },
+    "fmc": {
+      "event_count": 11,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "bunge": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "nutrien": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "yara": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "taifer": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "sqm": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "adm": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "mosaic": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "corteva": {
+      "event_count": 1,
+      "sentiment_avg": 1.0,
+      "rank": 10
+    },
+    "cnhi": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 118,
+        "last": 140,
+        "change_pct": -15.7
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-22",
+      "event_count": 32,
+      "sentiment_avg": 0.09
+    },
+    {
+      "date": "2026-12-23",
+      "event_count": 32,
+      "sentiment_avg": 0.08
+    },
+    {
+      "date": "2026-12-24",
+      "event_count": 24,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-12-25",
+      "event_count": 4,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-26",
+      "event_count": 6,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-27",
+      "event_count": 6,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-28",
+      "event_count": 14,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-22 ~ 2026-12-28）共 118 則事件，重點為「FMC Suspends Dividend, Pulls Cash Flow Guidance...」。Corteva表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "CF",
+        "reason": "本週出現 8 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "FMC",
+        "reason": "本週出現 11 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "Bunge",
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

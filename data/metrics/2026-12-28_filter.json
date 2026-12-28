@@ -1,0 +1,16 @@
+{
+  "total_raw": 374,
+  "dup_title": 197,
+  "no_date": 0,
+  "too_old": 137,
+  "gate1_fail": 3,
+  "gate2_fail": 17,
+  "passed": 20,
+  "gate2_samples": [
+    "The Mosaic Company(NYSE: MOS) added to S&P 1000 - marketscreener.com",
+    "The Mosaic Company (MOS) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+    "SQM: SEC Form 6-K filed by Sociedad Quimica y Minera S.A. - Quantisnow",
+    "Weekly Recap: CF Industries faces Missouri cartel suit and nine-month net income rises nearly 70% - ",
+    "CF Industries Holdings, Inc. (1CF.MI) cash flow - Yahoo Finance UK"
+  ]
+}

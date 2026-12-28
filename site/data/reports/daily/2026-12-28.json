@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:18:33.076924Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-28-009",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "How 4 Iowa farmers used 81 on-farm trials to boost profits",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/names-in-the-news/how-4-iowa-farmers-used-81-on-farm-trials-to-boost-profits"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-28-010",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Quality was top of mind at USA Rice Outlook Conference",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/rice/quality-was-top-of-mind-at-usa-rice-outlook-conference"
+    },
+    {
+      "rank": 3,
+      "event_id": "corteva-2026-12-28-002",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Lawsuit accuses Corteva of misleading investors about $250M inventory buildup in Brazil - The Indiana Lawyer",
+      "companies": [
+        "corteva"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOWxCbDNBa19sUnlCeUFBSk9IVjA5bW9IdVdRaHlDM29VUGZXRGU5X19RRVQxT0tZWEdKV3MwYUo3NzFSYlRhNFEzMWNwNkZ5WVhDeTAxczZsdE9hOVJNazd4ZXNiY0VNSHFnckg4WnBBQjVURFlOMGcyLTJvUVIwVzhJV1RfMllWLVhmeHFqc2FiZUgycjZaZElsTGlueWtSX09sT244NksxWDF5bGJFTWNBYjFDQUMtT3Z0UGtlWWdWLTNyOHQw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-28-008",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "USDA to change hog market reports as pork losses deepen",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://www.farmprogress.com/tv-and-radio/usda-to-change-hog-market-reports-as-pork-losses-deepen"
+    },
+    {
+      "rank": 5,
+      "event_id": "sqm-2026-12-28-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Sociedad Química y Minera de Chile S.A. Announces Credit Rating Update by Moody's - Nasdaq",
+      "companies": [
+        "sqm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGVQWXJ3c1hKTE9FVGJRbnV2cll1bmZLVmtLUVA2aVRLaFlDUFVqRWgwSUpMcGhsZ0pXSjFxcHFCdU8tUGp6d1VJTjNmQkxJal9mREQwRUJRMDNpeWJrOFJTb3pBVm5wY1ZPWTE5R3Q1WG5XdjRnM0dYS1RGR2tXQmlEMmM1cFY4OC0wN2taNlA5WVE5ZUNVU21Pb21mNk1USFpaY2RoYjNUSU0?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 12,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.08,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "crop_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 14,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 12,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "fmc",
+        "count": 2
+      },
+      {
+        "id": "sqm",
+        "count": 1
+      },
+      {
+        "id": "corteva",
+        "count": 1
+      },
+      {
+        "id": "cnhi",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 12
+      },
+      {
+        "id": "earnings",
+        "count": 2
+      },
+      {
+        "id": "crop_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 374,
+    "dup_title": 197,
+    "too_old": 137,
+    "gate1_blocked": 3,
+    "gate2_blocked": 17,
+    "passed": 20,
+    "pass_rate": "11.3%",
+    "gate2_block_rate": "9.6%",
+    "gate2_samples": [
+      "The Mosaic Company(NYSE: MOS) added to S&P 1000 - marketscreener.com",
+      "The Mosaic Company (MOS) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+      "SQM: SEC Form 6-K filed by Sociedad Quimica y Minera S.A. - Quantisnow",
+      "Weekly Recap: CF Industries faces Missouri cartel suit and nine-month net income rises nearly 70% - ",
+      "CF Industries Holdings, Inc. (1CF.MI) cash flow - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 14 則事件，焦點為FMC、SQM、Corteva相關動態：「How 4 Iowa farmers used 81 on-farm trials to boost profits」。主要關注主題為農業產業通用、法說會、農作物價格，市場情緒中性。",
+    "signals": [
+      {
+        "text": "How 4 Iowa farmers used 81 on-farm trials to boost profits（法說會、農業產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "Quality was top of mind at USA Rice Outlook Conference（法說會、農業產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "農作物價格話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
