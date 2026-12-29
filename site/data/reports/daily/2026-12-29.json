@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:04:54.658993Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "sqm-2026-12-29-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "SQM (NYSE:SQM) Stock Sees Modest Fair Value Cut As Lithium Price Caution Hits Targets - Yahoo Finance",
+      "companies": [
+        "sqm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWVGT01xbDFCLVM4ZXNJajRnWS1VTmlXTkR0bVJjRkxDZWRTa3VkWHhfOEpwbUsxN2ZTOVVxNVp4aE5QZ0NWRTU5b0FnV1M4WFRZMXd3N2V4QkJZSU5RS3dqaUhWZnhGWDJEUEowazR0Szh5d044bVl4MTNjSVpDRm50a3hkLUVDa05uRmdjR2JQUQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "yara-2026-12-29-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Yara International ASA (0O7D.L) stock price, news, quote and history - Yahoo Finance UK",
+      "companies": [
+        "yara"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14S0lLeld0aktKZHFrV0tkTUE0aldqeXFobkpGdE1OUU5pNzBEcmlsN3RnbFZ4ei1GelBDdEY5TU1pMDJWanROcDVxQ3Y5ZFVZOU9fYXFHUU43MlZpMjRueTVpQkU?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "adm-2026-12-29-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Archer-Daniels-Midland or Lowe’s: The One Dividend Stock I’d Hold for the Next 10 Years - Yahoo Finance",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOalJGUmp0U3JQdHU3UHoxR3RlUFFUWjJ5RXc5V05oeF92OC1tMTVnWjdBQ2c1ZXNudU04ZGRadzRyb0JDZk85d2xZcm5NaHhlRjdRdTJNUGN4ZmliTHRiNmFuTFlJLTVTYVU3RUJKd1VMeXVxcGI1NUExWmlVLWNGT1VRd09XbE5OSVBNbkhQSjhVOU53OEZtUWF5bzc?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "adm-2026-12-29-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "How a Staples-Led Defensive Day Helped Archer-Daniels-Midland (NYSE:ADM) Climb on the S&P 500 - kalkine.com",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRnFXMXo4WlB0R1J5SnBxMFZjTkNTOWc5S2tJNk10RHZySDdWUzctRFZMRFBVbEdMWWp2MkZxQVlxTDh3dUE3U1Uyd25jV013d1pyVHBzbk01Zm9zLVdXenRObV9ESUFmQ0w2VEN1MUJIcWhWYVZtUUZyMDQzemZQSWs5UlRkNWVyaWtzM2NtR0Nady11N0VTUjMzYTVzM0c0MmVfVElGTkJtdU1qcDZyR2FHbHhOZ1ZKV1JQZ0R0X2s?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-29-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "How diet shifts and thirst for biofuels rewrote grain demand story",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 13,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.1,
+      "sentiment_7d_avg": null
+    },
+    "planting_season": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 14,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 11,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "adm",
+        "count": 2
+      },
+      {
+        "id": "sqm",
+        "count": 1
+      },
+      {
+        "id": "yara",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 13
+      },
+      {
+        "id": "planting_season",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 372,
+    "dup_title": 193,
+    "too_old": 144,
+    "gate1_blocked": 2,
+    "gate2_blocked": 12,
+    "passed": 21,
+    "pass_rate": "11.7%",
+    "gate2_block_rate": "6.7%",
+    "gate2_samples": [
+      "The Mosaic Company (MOS) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+      "Weekly Recap: CF Industries faces Missouri cartel suit and nine-month net income rises nearly 70% - ",
+      "CF Industries Holdings, Inc. (1CF.MI) cash flow - Yahoo Finance UK",
+      "CF Industries Holdings, Inc. (C4F.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "Yara International ASA (0O7D.L) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 14 則事件，焦點為ADM、SQM、Yara相關動態：「SQM (NYSE:SQM) Stock Sees Modest Fair Value Cut As Lithiu...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "SQM (NYSE:SQM) Stock Sees Modest Fair Value Cut As Lithium Price Caution Hits...（農業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Yara International ASA (0O7D.L) stock price, news, quote and history - Yahoo ...（農業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

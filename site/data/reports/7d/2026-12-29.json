@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-29",
+  "date_range": {
+    "start": "2026-12-23",
+    "end": "2026-12-29"
+  },
+  "generated_at": "2026-12-29T16:04:54.750067Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "cf_industries-2026-12-23-003",
+      "date": "2026-12-23",
+      "title": "Fertilizer maker CF faces dimmer outlook after Iran war windfall - Reuters",
+      "importance_score": 0.75
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 68,
+      "last_week": 75,
+      "week_over_week_change": "-9%",
+      "sentiment_this_week": -0.01
+    },
+    "earnings": {
+      "this_week": 11,
+      "last_week": 9,
+      "week_over_week_change": "+22%",
+      "sentiment_this_week": 0.04
+    },
+    "natural_gas_feedstock": {
+      "this_week": 3,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "fertilizer_price": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "trade_policy": {
+      "this_week": 1,
+      "last_week": 1,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "crop_price": {
+      "this_week": 1,
+      "last_week": 2,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.0
+    },
+    "planting_season": {
+      "this_week": 1,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "nutrien": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "cf_industries": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "yara": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "taifer": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "fmc": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "sqm": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "adm": {
+      "event_count": 7,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "bunge": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "mosaic": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "corteva": {
+      "event_count": 1,
+      "sentiment_avg": 1.0,
+      "rank": 10
+    },
+    "cnhi": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 107,
+        "last": 145,
+        "change_pct": -26.2
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-23",
+      "event_count": 32,
+      "sentiment_avg": 0.08
+    },
+    {
+      "date": "2026-12-24",
+      "event_count": 24,
+      "sentiment_avg": 0.01
+    },
+    {
+      "date": "2026-12-25",
+      "event_count": 4,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-26",
+      "event_count": 6,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-27",
+      "event_count": 7,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-28",
+      "event_count": 20,
+      "sentiment_avg": -0.03
+    },
+    {
+      "date": "2026-12-29",
+      "event_count": 14,
+      "sentiment_avg": -0.09
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-23 ~ 2026-12-29）共 107 則事件，重點為「Fertilizer maker CF faces dimmer outlook after ...」。Corteva表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "CF",
+        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "FMC",
+        "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "SQM",
+        "reason": "本週出現 5 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
