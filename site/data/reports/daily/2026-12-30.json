@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T15:39:49.279974Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nutrien-2026-12-30-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Can Nutrien (TSX:NTR) Keep Its Dividend Well Supported Through the Fertilizer Cycle? - kalkine.ca",
+      "companies": [
+        "nutrien"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVGNfSE9HUVpjT2FxMUtxMGhNQUJ3WEJQYjBJdEJoWmt5TU1lSzJWYkN5U1ZkRlh1LTZCbXJiZVdrbFhRallZNUk0QnBMcmVqM1BlUTNBSU84bGtQb0R2cmd3YmNhc0J2SDd4WHJfQjZrWXI1eS0xSkVSOWVWQ09MSTFhMWNFSG92RGtnR0FoY2NCSTJSWmhhbTMtaWhmUk5UU2lkWlN3eXkyZWxCSHRiZmxKR1puTEF4TXdGdQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "cf_industries-2026-12-30-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "CF Industries Holdings, Inc. (0HQU.IL) Seasonal returns chart - Yahoo Finance UK",
+      "companies": [
+        "cf_industries"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01aVEwdFdsRTEyWExINktRMzZSYzZLQ1ZYLUNTeU1oSjFnVllEWnYtSE9QS0pxMnRHc1kzZThvQUI0WkRjWnItN0RVcHJzNkF4VGpoaTdFMGtBcVg4WVZaa25nTFJOdw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "fmc-2026-12-30-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Levi & Korsinsky Reminds FMC Corporation Investors of the Pending Class Action Lawsuit With a Lead Plaintiff Deadline of January 19, 2027 - FMC - PR Newswire",
+      "companies": [
+        "fmc"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPeG1VZWtOeWt4LW1oTG0yVF9hUm9zRnVQNWhHdjVudDBWc21pS29DT3d4RERXRHEtdkZSNHdFeWFQWThxWFZTRzRGbXJGVUlYNTRNdlFmYy01dFYzMjh3WjZ4OXNYZ3lacHU4eGRvUF9FV2poMHJOX1FNR1VkdnVrMXFjanpmMmp5N0h6OWMzQzN6VmtyQmVvVkotRl9FRURzVUpFZU41SFk3b0ZaMlZ5bVdsN0NXanEtZncxc01WRThTR0dvVkJUUWpqMEx5M0djbC1ZUjBRUzVhWG0tZmNtd1F5Y1gwX1pLaG9NZmpDbjl2U0NDc3F1OFdTMmRNY1RHTHc1SV9pQWdjVWpLU1ZjdVpXSmRBMkpZa0I1TS1kWWNWemM?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-30-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Think fast, think ahead: How to sell 2027 soybeans in 4 steps",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.farmprogress.com/markets-and-quotes/morning-market-review"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-30-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Trump orders EPA to speed up 4 pesticide safety reviews",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://www.farmprogress.com/tv-and-radio/trump-orders-epa-to-speed-up-4-pesticide-safety-reviews"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 17,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.03,
+      "sentiment_7d_avg": null
+    },
+    "planting_season": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "crop_price": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 18,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 17,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "nutrien",
+        "count": 1
+      },
+      {
+        "id": "cf_industries",
+        "count": 1
+      },
+      {
+        "id": "fmc",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 17
+      },
+      {
+        "id": "planting_season",
+        "count": 3
+      },
+      {
+        "id": "crop_price",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 370,
+    "dup_title": 182,
+    "too_old": 145,
+    "gate1_blocked": 1,
+    "gate2_blocked": 12,
+    "passed": 30,
+    "pass_rate": "16.0%",
+    "gate2_block_rate": "6.4%",
+    "gate2_samples": [
+      "CF Industries Holdings, Inc. (GEM) Statistics – EURONEXT:1CF - TradingView",
+      "Weekly Recap: CF Industries faces Missouri cartel suit and nine-month net income rises nearly 70% - ",
+      "CF Industries Holdings, Inc. (1CF.MI) cash flow - Yahoo Finance UK",
+      "Yara International ASA (0O7D.L) Seasonal returns chart - Yahoo Finance UK",
+      "Total current assets of OCI NV – BIVA:OCI/N - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 18 則事件，焦點為Nutrien Ltd、CF、FMC相關動態：「Can Nutrien (TSX:NTR) Keep Its Dividend Well Supported Th...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Can Nutrien (TSX:NTR) Keep Its Dividend Well Supported Through the Fertilizer...（農業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "CF Industries Holdings, Inc. (0HQU.IL) Seasonal returns chart - Yahoo Finance UK（農業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "農作物價格話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

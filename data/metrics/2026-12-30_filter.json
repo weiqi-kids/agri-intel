@@ -1,0 +1,16 @@
+{
+  "total_raw": 370,
+  "dup_title": 182,
+  "no_date": 0,
+  "too_old": 145,
+  "gate1_fail": 1,
+  "gate2_fail": 12,
+  "passed": 30,
+  "gate2_samples": [
+    "CF Industries Holdings, Inc. (GEM) Statistics – EURONEXT:1CF - TradingView",
+    "Weekly Recap: CF Industries faces Missouri cartel suit and nine-month net income rises nearly 70% - ",
+    "CF Industries Holdings, Inc. (1CF.MI) cash flow - Yahoo Finance UK",
+    "Yara International ASA (0O7D.L) Seasonal returns chart - Yahoo Finance UK",
+    "Total current assets of OCI NV – BIVA:OCI/N - TradingView"
+  ]
+}
