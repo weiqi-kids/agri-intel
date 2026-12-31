@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T15:53:16.216501Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-31-010",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Farm groups urge court to overturn EPA dicamba approval",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://www.farmprogress.com/tv-and-radio/farm-groups-urge-court-to-overturn-epa-dicamba-approval"
+    },
+    {
+      "rank": 2,
+      "event_id": "intrepid-2026-12-31-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Intrepid Potash (IPI) Down 4.6%: GF Value $27.74 vs $30.33 - GuruFocus",
+      "companies": [
+        "intrepid"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM3pLcGQ1aWdQQ21pUXJKc1RvVzhjR3pMOXNVU21TN2pVd2pQQmFKTkpQTGlWS3lFVXV1enlDNFV6aHlvS2NNX09jMjZJQXcxeGpYcW1WcHQ5SmVhSlVEZzRwTGZDUWFPYjQ5Uk9hVVpLRW92bmxQcHZiOVJKRTZCeDh2UVZNYjJYN2FjV2pibG80QQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "fmc-2026-12-31-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "SueWallSt Reminds Shareholders of a Lead Plaintiff Deadline of January 19, 2027 in FMC Corporation Lawsuit - FMC - Morningstar",
+      "companies": [
+        "fmc"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUlpsYmNPaU5FMHN5NlpuUE00dktmUHRkakYxUHdJcGdkSTR2VVdxa3lHRlNyYnVBTDRUSnlSbXBHZ2VmZFFCT3FjU0M1SFh3WnRHZFdTTlJ1MGFnLUZ1alZodGo5dEN2MVFtV25xSHNZWE5CSFY3S2dENl9JOFllV0xoWV9Uc0dxZHlERHdUcElGWi1YMVhPdVhjMVRnRWlvVVdqcEF4Mm1kSjZjSVItUFcyTW5sUGRrS2tMRld1ZTJaalVYUWNTdFBQelZ6dFU5Y1d1cGJZRjN1eGFnS3BqWHFSUTB2emo5SG1NaUpyMnZ3WDBHc2ExU0c2RDZBeTA?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "fmc-2026-12-31-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Did FMC Corporation Insiders Breach their Fiduciary Duties to Shareholders? - The Conway Daily Sun",
+      "companies": [
+        "fmc"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQMkYyMkU0VVNvVmw1OVBJdkZUZU1kRDdIV1E3M1FpOEpvMXcxMWJVUzlTTWduZ1I4Nzk0VDlablY2blVkbUxSSnVmUEJTaG82MXMxSk4wTWo3RWdpUmJqdDZkV2NUM1EyOENZdkk3dVBxSnoyWVZEOTgycXFwUmY3U1V3ay00SlZHZE5fZUhvNVhfVFpNX0VqUEloZTJST1Bid19nYlM4amJyT0Fta1RrWHFIdFdJRXJCQjVUYkp3X2UxRWc5UUxfblBmVHBaejVrUFRIUDlfeXhKb0hUbUdReFdoWTk0ZEdQeWc5S1VhMVJHTFRIWkxhYXE1TmN6akVMeFZYYjUwdkhKYlA3RTZudGZiT1k?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "adm-2026-12-31-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Freedom Broker initiates coverage of Archer-Daniels-Midland at Hold, sets price target at $65 - TradingView",
+      "companies": [
+        "adm"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQakRGbjFsVkNSTV9qSVNBN3I5RVJqNWZXSVViVW16d1ppNTllRWoxZFg2QXEwRnZDLWdra3BadlN1TEJGVWF0TzA0THpRTjZVbmhrMngwTkxqamFCR1NmalNtVkRJRGlXeTJqaWlGTjR0dmZGNHdBSEV6STNIZTBJbVdiQjJQNjE5SktfTTJCZVJ3NmFnMVRmcE5DS0ZoOHh0cy1IMjd5em1ZZHluRFhnVUNiVURvUWtlek1nc0U4eWtlWEVsbml0ZU9LeHB2Zl9wQU85T25OWE9EOEJ0UXJ5bVBRZHRyZEJi?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 15,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.07,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 18,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 17,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "fmc",
+        "count": 2
+      },
+      {
+        "id": "adm",
+        "count": 2
+      },
+      {
+        "id": "bunge",
+        "count": 2
+      },
+      {
+        "id": "intrepid",
+        "count": 1
+      },
+      {
+        "id": "cnhi",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 15
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 352,
+    "dup_title": 199,
+    "too_old": 115,
+    "gate1_blocked": 3,
+    "gate2_blocked": 14,
+    "passed": 21,
+    "pass_rate": "13.7%",
+    "gate2_block_rate": "9.2%",
+    "gate2_samples": [
+      "Weekly Recap: CF Industries faces Missouri cartel suit and nine-month net income rises nearly 70% - ",
+      "CF Industries Holdings, Inc. (GEM) Statistics – EURONEXT:1CF - TradingView",
+      "CF Industries Holdings, Inc. (C4F.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "Yara International ASA (0O7D.L) Seasonal returns chart - Yahoo Finance UK",
+      "OCI NV (OIC.HA) income statement - Yahoo Finance Australia"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 18 則事件，焦點為FMC、ADM、Bunge相關動態：「Farm groups urge court to overturn EPA dicamba approval」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Farm groups urge court to overturn EPA dicamba approval（農業產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Intrepid Potash (IPI) Down 4.6%: GF Value $27.74 vs $30.33 - GuruFocus（農業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

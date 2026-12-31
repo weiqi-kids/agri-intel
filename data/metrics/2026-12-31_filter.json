@@ -1,0 +1,16 @@
+{
+  "total_raw": 352,
+  "dup_title": 199,
+  "no_date": 0,
+  "too_old": 115,
+  "gate1_fail": 3,
+  "gate2_fail": 14,
+  "passed": 21,
+  "gate2_samples": [
+    "Weekly Recap: CF Industries faces Missouri cartel suit and nine-month net income rises nearly 70% - ",
+    "CF Industries Holdings, Inc. (GEM) Statistics – EURONEXT:1CF - TradingView",
+    "CF Industries Holdings, Inc. (C4F.F) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "Yara International ASA (0O7D.L) Seasonal returns chart - Yahoo Finance UK",
+    "OCI NV (OIC.HA) income statement - Yahoo Finance Australia"
+  ]
+}
