@@ -1,0 +1,196 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:12:55.769679Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "cnhi-2027-01-01-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "CNH industrial 1Q-20 ag-equipment revenues drop 10% - AgroSpectrum India",
+      "companies": [
+        "cnhi"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeTkwWjJ0YklCM0pHck45VF8zMkJZVjk1RHA5enZDVEM1aHhteU1BbFYxaktycVNwOG1oZ014amUtWk9NaXNpa2xkX1dUaV9feFZ0cDRyZUt6VU8xN1JPVWdfZUxaM3hMaEY3WUJ1Q0cwVFJ3NWJuNmM2NHlONXhyVW1zNlBuVEpNQVlwN1hBcDhjNDdlYWdDYXNHUUttS0FNbzg4RTFrYUZrX3NJTTdF?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2027-01-01-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Archer Daniels Midland Price Target Announced at $65.00/Share by Freedom Broker - Moomoo",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQWtaOUQ2N2FOd3BFdG5qOWtXSW5DWTdSUFNqS1dJYnM3U01JcVM2YXBFc2dSbUtDUHprb19lMVhuVHhWdzhjRzBVUHhGNkdjdVUyOGlhcEJIVThZM0FtajM0QXdIWWpybnQ3TUpNb1FhT2FoU1hGeTBiRHExc3lncmFBZ3QzLUJSMVN0Vko3Zld5d3pOSDloN1ZtdXEwTVNBUmNiMldacw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2027-01-01-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "This Dividend King Has Raised Its Payout for 54 Straight Years and Its Stock Just Got Cheaper - 24/7 Wall St.",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObHpvTEJpRDRjamt4RC1adURic0JDMUpvU1N1UHV1dzZ3ZUlvQXNOd09zcnlJWHcxb0dOeDE3V042aUJYUElpMlN6Zi1kMGJSNkVyWjAxQkNHZzB4T0MzR1A5Zzc3a0RZMjZBOXVsRnlodVFKRWZDWTI4b1N0NDJSZXhBd1o0VFZldFdHOEM2bnFBTmhUN2JvTzZwSWhycm5rUXhEVF80cVhVMUFZQUtqNmNXUkYyUWpQcXY1dmVKM2ZldG9vQzhWblI0eDFVcDQwWUJoYmFSaDZta3ZnLU1pdDF3djRCazZwV2EwN3NjNUEzekd4ZlI1eXpwX1BaUnBFTGc?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "bunge-2027-01-01-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Bunge Global Rises After New Buy Rating Highlights Valuation Upside - Quiver Quantitative",
+      "companies": [
+        "bunge"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUFIcnhPaldNNWpadTE1MUdJbXdpakdDTzNBVm9JME5jRTVBNG5tR0dvaGpaSFYzRmNPZHB1bTlVWHRRbW1teDdrUmlsTzhDZlhpTm5YYTNYdHpXS3FDY0hldHRPaEZiLXcwbG1qRWtBbnhBZ0N1TnhLdm9rQUVmSDRmY1N0UzhoME1SYkdCWjhHa2RsYS1kQ2p5MGRpNjdoTXc?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2027-01-01-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Kenya’s Lystra Agriculture partners with India’s T. Stanes to champion sustainable farming - Citizen Digital",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRElFRG1VbXhaZlBndHJiTFFGaXVOeHdENW4wU2ZXY2s2RVNGdm1OZW1KengtcnZDMTdvQmprLUFYMHcxYTI3b1VURmIxMWdSWmd0TGNOQ083ZU54NjBaYTdTMl9xUkk4R2dCUXJ2bTcyalFGZTlIWlA2b19tU0hUN0V6S0NzSFFzQlVjSllWNFhtU0ZJXzVTVnp2aHFaUE4zbW9ieXZxMHBZWHlpYkR4YnJlSTFDd3dKSkV4cUVCV3NkejFSZ0E?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 5,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 5,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "bunge",
+        "count": 1
+      },
+      {
+        "id": "cnhi",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 4
+      },
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 372,
+    "dup_title": 200,
+    "too_old": 140,
+    "gate1_blocked": 3,
+    "gate2_blocked": 16,
+    "passed": 13,
+    "pass_rate": "7.6%",
+    "gate2_block_rate": "9.3%",
+    "gate2_samples": [
+      "Sociedad Química y Minera de Chile S.A.（NYSE: SQM）の株式はいつ購入すべきか？ - Moomoo",
+      "CF Industries Holdings, Inc. (GEM) News — EURONEXT:1CF - TradingView",
+      "Weekly Recap: CF Industries faces Missouri cartel suit and nine-month net income rises nearly 70% - ",
+      "CF Industries Holdings, Inc. (GEM) Statistics – EURONEXT:1CF - TradingView",
+      "Yara International ASA (YARO.XD) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 5 則事件，焦點為Bunge、CNH相關動態：「CNH industrial 1Q-20 ag-equipment revenues drop 10% - Agr...」。主要關注主題為農業產業通用、法說會，市場情緒中性。",
+    "signals": [
+      {
+        "text": "CNH industrial 1Q-20 ag-equipment revenues drop 10% - AgroSpectrum India（法說會）",
+        "level": "yellow"
+      },
+      {
+        "text": "Archer Daniels Midland Price Target Announced at $65.00/Share by Freedom Brok...（農業產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

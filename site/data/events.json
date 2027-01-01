@@ -19,6 +19,100 @@
     ]
   },
   {
+    "id": "unknown-2027-01-01-001",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Archer Daniels Midland Price Target Announced at $65.00/Share by Freedom Broker - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNQWtaOUQ2N2FOd3BFdG5qOWtXSW5DWTdSUFNqS1dJYnM3U01JcVM2YXBFc2dSbUtDUHprb19lMVhuVHhWdzhjRzBVUHhGNkdjdVUyOGlhcEJIVThZM0FtajM0QXdIWWpybnQ3TUpNb1",
+    "sources": [
+      {
+        "name": "adm",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQWtaOUQ2N2FOd3BFdG5qOWtXSW5DWTdSUFNqS1dJYnM3U01JcVM2YXBFc2dSbUtDUHprb19lMVhuVHhWdzhjRzBVUHhGNkdjdVUyOGlhcEJIVThZM0FtajM0QXdIWWpybnQ3TUpNb1FhT2FoU1hGeTBiRHExc3lncmFBZ3QzLUJSMVN0Vko3Zld5d3pOSDloN1ZtdXEwTVNBUmNiMldacw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-002",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "This Dividend King Has Raised Its Payout for 54 Straight Years and Its Stock Just Got Cheaper - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggJBVV95cUxObHpvTEJpRDRjamt4RC1adURic0JDMUpvU1N1UHV1dzZ3ZUlvQXNOd09zcnlJWHcxb0dOeDE3V042aUJYUElpMlN6Zi1kMGJSNkVyWjAxQkNHZzB4T0MzR1A5Zzc3a0RZMjZBOXVsRn",
+    "sources": [
+      {
+        "name": "adm",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObHpvTEJpRDRjamt4RC1adURic0JDMUpvU1N1UHV1dzZ3ZUlvQXNOd09zcnlJWHcxb0dOeDE3V042aUJYUElpMlN6Zi1kMGJSNkVyWjAxQkNHZzB4T0MzR1A5Zzc3a0RZMjZBOXVsRnlodVFKRWZDWTI4b1N0NDJSZXhBd1o0VFZldFdHOEM2bnFBTmhUN2JvTzZwSWhycm5rUXhEVF80cVhVMUFZQUtqNmNXUkYyUWpQcXY1dmVKM2ZldG9vQzhWblI0eDFVcDQwWUJoYmFSaDZta3ZnLU1pdDF3djRCazZwV2EwN3NjNUEzekd4ZlI1eXpwX1BaUnBFTGc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "bunge-2027-01-01-003",
+    "date": "2027-01-01",
+    "companies": [
+      "bunge"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Bunge Global Rises After New Buy Rating Highlights Valuation Upside - Quiver Quantitative",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUFIcnhPaldNNWpadTE1MUdJbXdpakdDTzNBVm9JME5jRTVBNG5tR0dvaGpaSFYzRmNPZHB1bTlVWHRRbW1teDdrUmlsTzhDZlhpTm5YYTNYdHpXS3FDY0hldHRPaEZiLXcwbG1qRW",
+    "sources": [
+      {
+        "name": "bunge",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUFIcnhPaldNNWpadTE1MUdJbXdpakdDTzNBVm9JME5jRTVBNG5tR0dvaGpaSFYzRmNPZHB1bTlVWHRRbW1teDdrUmlsTzhDZlhpTm5YYTNYdHpXS3FDY0hldHRPaEZiLXcwbG1qRWtBbnhBZ0N1TnhLdm9rQUVmSDRmY1N0UzhoME1SYkdCWjhHa2RsYS1kQ2p5MGRpNjdoTXc?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "cnhi-2027-01-01-004",
+    "date": "2027-01-01",
+    "companies": [
+      "cnhi"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "CNH industrial 1Q-20 ag-equipment revenues drop 10% - AgroSpectrum India",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNeTkwWjJ0YklCM0pHck45VF8zMkJZVjk1RHA5enZDVEM1aHhteU1BbFYxaktycVNwOG1oZ014amUtWk9NaXNpa2xkX1dUaV9feFZ0cDRyZUt6VU8xN1JPVWdfZUxaM3hMaEY3WUJ1Q0",
+    "sources": [
+      {
+        "name": "cnhi",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeTkwWjJ0YklCM0pHck45VF8zMkJZVjk1RHA5enZDVEM1aHhteU1BbFYxaktycVNwOG1oZ014amUtWk9NaXNpa2xkX1dUaV9feFZ0cDRyZUt6VU8xN1JPVWdfZUxaM3hMaEY3WUJ1Q0cwVFJ3NWJuNmM2NHlONXhyVW1zNlBuVEpNQVlwN1hBcDhjNDdlYWdDYXNHUUttS0FNbzg4RTFrYUZrX3NJTTdF?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2027-01-01-005",
+    "date": "2027-01-01",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Kenya’s Lystra Agriculture partners with India’s T. Stanes to champion sustainable farming - Citizen Digital",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNRElFRG1VbXhaZlBndHJiTFFGaXVOeHdENW4wU2ZXY2s2RVNGdm1OZW1KengtcnZDMTdvQmprLUFYMHcxYTI3b1VURmIxMWdSWmd0TGNOQ083ZU54NjBaYTdTMl9xUkk4R2dCUXJ2bT",
+    "sources": [
+      {
+        "name": "google_news_agriculture",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRElFRG1VbXhaZlBndHJiTFFGaXVOeHdENW4wU2ZXY2s2RVNGdm1OZW1KengtcnZDMTdvQmprLUFYMHcxYTI3b1VURmIxMWdSWmd0TGNOQ083ZU54NjBaYTdTMl9xUkk4R2dCUXJ2bTcyalFGZTlIWlA2b19tU0hUN0V6S0NzSFFzQlVjSllWNFhtU0ZJXzVTVnp2aHFaUE4zbW9ieXZxMHBZWHlpYkR4YnJlSTFDd3dKSkV4cUVCV3NkejFSZ0E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "intrepid-2026-12-31-001",
     "date": "2026-12-31",
     "companies": [
@@ -348,6 +442,121 @@
       {
         "name": "farm_progress",
         "url": "https://www.farmprogress.com/farm-life/look-back-at-2026-s-top-farm-press-articles",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sqm-2026-12-31-019",
+    "date": "2026-12-31",
+    "companies": [
+      "sqm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Is Analyst Estimate Cuts Altering The Investment Case For SQM Stock? - Simply Wall St",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMDRWRlRfbExxU2R4RFdVMFQyVEd6cnM1UlVNc2NiNmVVdzIxX0E5MHF0ZTdfYVhpQUp2dllkVTg1REl6YjI5U2loQnJqdjVSSldQYzBMcEJzcHRfYkVEUEJNTTNYQWJhWXJYVURCRm",
+    "sources": [
+      {
+        "name": "sqm",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMDRWRlRfbExxU2R4RFdVMFQyVEd6cnM1UlVNc2NiNmVVdzIxX0E5MHF0ZTdfYVhpQUp2dllkVTg1REl6YjI5U2loQnJqdjVSSldQYzBMcEJzcHRfYkVEUEJNTTNYQWJhWXJYVURCRmY5Yzg0MmxWSTREVlZUR3U0ZkdESmMwMV9ldXNqYWsxLU9hZFFYcWxwc0Ria3UzSnZWU0c4bWVMQm43NmM4cExOT2NkQ2l5WjJKUTZRUnRtMWhkcXVLMm9KaktjOVFLWWYwVWNJcHpudUNDQ24zNlVfaF83Y3Jud9IB6wFBVV95cUxOUXd2eEV3SmxNbmlYRVR3YW42SDlmeG1qaVVEUWhNZkdIQkcxdDVGUXhoazg4bGdWRW5UcDRNMkJMQU5VWFZvUk5jMnRuOG9TSGZrVEdhdUp2Z3ZZMmdPTDE0Q2FyLUlOWXJqaEowRkF1R0g3djYzNkdyb2JLX3lqc1ZXellOMG1GOTNibk1Ha08wOEEzQ2RQRkJkQzdpNHBYQm1RN055RnFMd2pCXzJNUlo4ek1UNGRTU2lQM0I3cUhsZXhYWlctclFnNWZWM2gzZUlOcExlVGIxa09PQUc1N29GbC0xMWdqT0I0?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "fmc-2026-12-31-020",
+    "date": "2026-12-31",
+    "companies": [
+      "fmc"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "SueWallSt Reminds Shareholders of a Lead Plaintiff Deadline of January 19, 2027 in FMC Corporation Lawsuit - FMC - herald-dispatch.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAJBVV95cUxPdktmTEhIUjBuU1l0MEtSbGhjdFRNTjFWanV0eGtydXFZUHJYcW1jVF9QdU04Rmg2ME5seFMxM01mYkU0dktZR2pSMl9rSHdNSWlHLW5mZHh0VjFIdVlnOExyTjhZZlhYODdxUHoyTn",
+    "sources": [
+      {
+        "name": "fmc",
+        "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPdktmTEhIUjBuU1l0MEtSbGhjdFRNTjFWanV0eGtydXFZUHJYcW1jVF9QdU04Rmg2ME5seFMxM01mYkU0dktZR2pSMl9rSHdNSWlHLW5mZHh0VjFIdVlnOExyTjhZZlhYODdxUHoyTndSY0ZoQy12Qmt6clNGMFVVS19VMTN1aWhFd3N4X1BBNjVBNWJYNnRnemhkS3NZODkzcmR1aFFuc0V4cFM1cE45QV9kNFR4bjhyN1ZnRGswYkwzaHNSdlk4U19nNW1NaDlzM1R4VVpKY2FKNURzdG5JbThHSFRhbGdxMFR6TjM4djdidVVuYmNQWE80MzFIZTkzSFBSTjZaZnBOVFExLVl0cDhHYlRYcTRmcTM5Z21ibTBWMXVyWEkxdUw2Umc3QllfVEVvYg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adm-2026-12-31-021",
+    "date": "2026-12-31",
+    "companies": [
+      "adm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Operating income of Archer-Daniels-Midland Company (GEM) – EURONEXT:1ADM - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNa2swNGoxZUJiYWFmeHpLekxJMUxNbVBadGd1QWZUN1RlTGhEdTlSdllzV29Gb3daeEV4Wks2UEczWXUtcTlVaTQ0TjVKazdycVlsOVJNTGtoQmZidmFSdEhRMkRiUHZzRW1vN040RG",
+    "sources": [
+      {
+        "name": "adm",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa2swNGoxZUJiYWFmeHpLekxJMUxNbVBadGd1QWZUN1RlTGhEdTlSdllzV29Gb3daeEV4Wks2UEczWXUtcTlVaTQ0TjVKazdycVlsOVJNTGtoQmZidmFSdEhRMkRiUHZzRW1vN040RGVJR2ZmUmJtUDc3LVNRUVo5b2U1X3haWFRhdzRvWWJzX0VTUERN?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "adm-2026-12-31-022",
+    "date": "2026-12-31",
+    "companies": [
+      "adm"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Archer-Daniels-Midland Company (ARDA.VI) Analyst insights, Price targets and Recommendations - Yahoo Finance UK",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE10NlFfTjV4YnN0NGgzOURhOFpZV3NCWVQ2TUZlT1NHT2VRU2VWV0xYbXlXZm5OcVFLVmx4VnBrZm9iLUVwWHcyZHVUY2x1SjU4ekhRNkpHdFJSOEJWTExrVzFBVnhkdDVjN1lmeQ?oc=",
+    "sources": [
+      {
+        "name": "adm",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10NlFfTjV4YnN0NGgzOURhOFpZV3NCWVQ2TUZlT1NHT2VRU2VWV0xYbXlXZm5OcVFLVmx4VnBrZm9iLUVwWHcyZHVUY2x1SjU4ekhRNkpHdFJSOEJWTExrVzFBVnhkdDVjN1lmeQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "bunge-2026-12-31-023",
+    "date": "2026-12-31",
+    "companies": [
+      "bunge"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Bunge Global (BG) Jumps 3.7%, GF Score 78/100 - GuruFocus",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNQUYyVVBJcUlocWFpZHdXMGk3QllCMTRLTEFfcVFvYlNuQnEzY1hDX3N3YlNUU2xCNUh0QjNJZ3lzel83Mll0T3d5M3NfZ3VCNGVadjVfQjNYb1N3RUs4MXRVZUp5akppRUMyME5tYm",
+    "sources": [
+      {
+        "name": "bunge",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQUYyVVBJcUlocWFpZHdXMGk3QllCMTRLTEFfcVFvYlNuQnEzY1hDX3N3YlNUU2xCNUh0QjNJZ3lzel83Mll0T3d5M3NfZ3VCNGVadjVfQjNYb1N3RUs4MXRVZUp5akppRUMyME5tYmZPTVlmc1RVX3B0MXNTVE5ldUhnV1U?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-31-024",
+    "date": "2026-12-31",
+    "companies": [],
+    "topics": [
+      "crop_price",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "That’s a wrap for 2026",
+    "summary": "Afternoon Market Recap: Grain prices were mixed in the year’s final session.",
+    "sources": [
+      {
+        "name": "farm_progress",
+        "url": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap",
         "type": "rss"
       }
     ]
@@ -736,6 +945,27 @@
       {
         "name": "farm_progress",
         "url": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "bunge-2026-12-30-022",
+    "date": "2026-12-30",
+    "companies": [
+      "bunge"
+    ],
+    "topics": [
+      "earnings",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Bunge Limited Announces Unaudited Consolidated Earnings Results for the Fourth Quarter and Year Ended December 31, 2017; Provides Earnings Guidance for the Full Year of 2018; Reports Impairment Charges for the Fourth Quarter Ended December 31, - www.marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxNUDlxMWVpbDlHcHhqS1ZXeHdzdEoxeHp2aEZpMEI3ZEVFVmpPZklKWXhJaDVobkdQZmZGUnR4V3RmdmJCN0xHTGxrS0FHWHd5SFl5YWxEUXlzcmhvTXNLc1lPajV1ZjZYTUpaVVN3WT",
+    "sources": [
+      {
+        "name": "bunge",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNUDlxMWVpbDlHcHhqS1ZXeHdzdEoxeHp2aEZpMEI3ZEVFVmpPZklKWXhJaDVobkdQZmZGUnR4V3RmdmJCN0xHTGxrS0FHWHd5SFl5YWxEUXlzcmhvTXNLc1lPajV1ZjZYTUpaVVN3WTBJS2ZFZ2huM2VseG4zVGZUdFR3MG00NzdpWmRKNmZqY3VzWktpWDVkNnplLUJtTzJuY2tYRk5YSkptd2lIMFJSbkUwNzktZ1hrSmhtRlBuRmRzdWNnYVFoQ3pyaDd5dUtjcGo0R1EwVlZKX1A3b3RqTjhpOTBjRXdJdERzS2ZoZ1BHbllPRGw4R0xUc2xyS3BVX2JYMF9SSWhBbmJt?oc=5",
         "type": "rss"
       }
     ]
@@ -1149,6 +1379,24 @@
       {
         "name": "farm_progress",
         "url": "https://www.farmprogress.com/soybean/sell-your-2027-soybean-crop-in-4-steps",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "fmc-2026-12-29-023",
+    "date": "2026-12-29",
+    "companies": [
+      "fmc"
+    ],
+    "topics": [],
+    "impact": "negative",
+    "title": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in FMC Corporation of Class Action Lawsuit and Upcoming Deadlines – FMC - FinancialContent",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAJBVV95cUxPTGkwakdXS1RZM2xUX2NYRi1fdV9nQV9mRl8zRzJvLXZSWUhTMERSYUJCdDhNamwyajdtRlpDUGYtNjRpdzh4ZUw4a0Jqc2hIQm1sMW9YRDZNVnV5OXptbGZTY1BfeE11UmNmRG9ROG",
+    "sources": [
+      {
+        "name": "fmc",
+        "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPTGkwakdXS1RZM2xUX2NYRi1fdV9nQV9mRl8zRzJvLXZSWUhTMERSYUJCdDhNamwyajdtRlpDUGYtNjRpdzh4ZUw4a0Jqc2hIQm1sMW9YRDZNVnV5OXptbGZTY1BfeE11UmNmRG9ROGxNZllYN0VZV0d2eENRMXU2R3Q3QkJxdXprcGFlZ1YxOVZldnFrN05hb1VPektDODJwenNFZi1FV0JPd0ZyaHMzWkdubV91ZGl5U1hobS04QXliTHh0YS1PbEctMlpVQVVXQ2ZDVWZ5WlppUmZ0OG85RENhbWFPdm1KX0N3Ml8yLW5HMzhTa1pUWGNvQmhPdmwwU2k1Z3M1Q1NfWFRibTJaazRTRHFuZS0zdVJCTXNBRkhnMW9aYWpCMVRZMWdFbDVzYVFRSkhaNV8tZ2pTTjJTTTVhSVk?oc=5",
         "type": "rss"
       }
     ]

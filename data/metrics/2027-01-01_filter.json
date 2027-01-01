@@ -1,0 +1,16 @@
+{
+  "total_raw": 372,
+  "dup_title": 200,
+  "no_date": 0,
+  "too_old": 140,
+  "gate1_fail": 3,
+  "gate2_fail": 16,
+  "passed": 13,
+  "gate2_samples": [
+    "Sociedad Química y Minera de Chile S.A.（NYSE: SQM）の株式はいつ購入すべきか？ - Moomoo",
+    "CF Industries Holdings, Inc. (GEM) News — EURONEXT:1CF - TradingView",
+    "Weekly Recap: CF Industries faces Missouri cartel suit and nine-month net income rises nearly 70% - ",
+    "CF Industries Holdings, Inc. (GEM) Statistics – EURONEXT:1CF - TradingView",
+    "Yara International ASA (YARO.XD) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
